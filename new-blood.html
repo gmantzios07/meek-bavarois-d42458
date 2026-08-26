@@ -142,6 +142,22 @@ a{color:inherit} img{max-width:100%;display:block} button{font:inherit}
 .note{display:grid;grid-template-columns:1fr 1fr;border-bottom:var(--line)}
 .note h2{margin:0;padding:clamp(42px,6vw,82px) var(--pad);border-right:var(--line);font:900 clamp(3rem,6vw,6rem)/.86 var(--display);text-transform:uppercase;letter-spacing:-.055em;background:var(--paper2)}
 .note-copy{padding:clamp(42px,6vw,82px) var(--pad)}.note-copy p{max-width:64ch}
+.note-copy .acknowledgement-note{
+  margin-top:28px;
+  padding-top:17px;
+  border-top:var(--line);
+  max-width:64ch;
+  font-size:.88rem;
+  line-height:1.5;
+}
+.note-copy .acknowledgement-note strong{
+  display:block;
+  margin-bottom:7px;
+  font:.65rem var(--mono);
+  text-transform:uppercase;
+  letter-spacing:.11em;
+  color:var(--blue);
+}
 .note-copy .content-note{margin-top:26px;padding:16px;border:var(--line);font:.72rem var(--mono);text-transform:uppercase;letter-spacing:.08em}
 
 .return-row{display:grid;grid-template-columns:1fr 1fr;border-bottom:var(--line)}
@@ -503,6 +519,7 @@ footer div:last-child{border-right:0;text-align:right}
   <h2>About this Dispatch</h2>
   <div class="note-copy">
     <p>This page documents the March 2026 MRU presentation while situating it within the longer life of <em>New Blood</em>. Event details and production credits have been checked against MRU, the official New Blood site, Calgary Arts Development, One Yellow Rabbit, and documentary information published by Peter Gabriel's official site.</p>
+    <div class="acknowledgement-note"><strong>Acknowledgement</strong>With thanks to Professor Mary-Lee Mulholland for her support of AAMRU and for helping facilitate <em>New Blood</em>’s return to Mount Royal University.</div>
     <div class="content-note">Content note / residential schools · colonial violence · addiction · intergenerational trauma</div>
   </div>
 </section>
