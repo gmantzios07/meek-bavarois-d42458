@@ -1513,6 +1513,37 @@ img,svg,video,iframe{max-width:100%}
 /* Remove the faint quarter-column guide lines from the page canvas only. */
 .shell,.site-shell{background:var(--paper) !important;}
 </style>
+
+<style id="home-panel-heading-unification">
+/* Keep the three homepage panel headings visually consistent and on one line. */
+#projects .section-title h2,
+#dispatches .section-title h2,
+#ethics .section-title h2{
+  font-size:clamp(2.35rem,4.35vw,4.65rem) !important;
+  line-height:.9 !important;
+  letter-spacing:-.045em !important;
+  white-space:nowrap !important;
+  overflow-wrap:normal !important;
+  word-break:normal !important;
+}
+@media(max-width:700px){
+  #projects .section-title h2,
+  #dispatches .section-title h2,
+  #ethics .section-title h2{
+    font-size:clamp(.94rem,4.25vw,1.8rem) !important;
+    line-height:.94 !important;
+    letter-spacing:-.035em !important;
+  }
+}
+@media(max-width:400px){
+  #projects .section-title h2,
+  #dispatches .section-title h2,
+  #ethics .section-title h2{
+    font-size:clamp(.78rem,3.55vw,.92rem) !important;
+    letter-spacing:-.025em !important;
+  }
+}
+</style>
 </head>
 <body>
 <div class="site-shell">
