@@ -1,22 +1,32 @@
 #!/bin/bash
 set -e
 
-HERE="$(cd "$(dirname "$0")" && pwd)"
-PYTHON="$(command -v python3 || true)"
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 
-if [ -z "$PYTHON" ]; then
-  osascript -e 'display alert "Python 3 is required" message "Open Terminal and install Apple command-line tools with: xcode-select --install" as critical'
+clear
+echo "ERPL — Upcoming Events Gallery Update"
+echo
+echo "This installer creates a central events gallery and three linked event pages."
+echo "It also makes a timestamped safety backup before changing any files."
+echo
+
+if [ -f "$PWD/upcoming-events.html" ] && [ -f "$PWD/index.html" ]; then
+  WEBSITE_DIR="$PWD"
+elif [ -f "$SCRIPT_DIR/../upcoming-events.html" ] && [ -f "$SCRIPT_DIR/../index.html" ]; then
+  WEBSITE_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+else
+  WEBSITE_DIR="$(osascript -e 'POSIX path of (choose folder with prompt "Choose the ERPL website repository folder")' 2>/dev/null || true)"
+fi
+
+if [ -z "$WEBSITE_DIR" ]; then
+  echo "No website folder was selected. Nothing was changed."
+  echo
+  read -r -p "Press Return to close..." _
   exit 1
 fi
 
-DEFAULT_REPO="$HOME/Documents/ERPL Website"
-if [ -f "$DEFAULT_REPO/upcoming-events.html" ] && [ -f "$DEFAULT_REPO/index.html" ]; then
-  REPO="$DEFAULT_REPO"
-else
-  REPO="$(osascript -e 'POSIX path of (choose folder with prompt "Choose the ERPL GitHub repository folder — the folder containing index.html and upcoming-events.html")')"
-  REPO="${REPO%/}"
-fi
+cd "$WEBSITE_DIR"
+/usr/bin/python3 "$SCRIPT_DIR/update_upcoming_events_gallery.py"
 
-"$PYTHON" "$HERE/update_upcoming_events_with_maya.py" "$REPO"
-
-osascript -e 'display dialog "The Indigenous Maya political ontology event has been added locally. Open GitHub Desktop and review the two changed files before committing and pushing." buttons {"OK"} default button "OK" with title "ERPL Upcoming Events"'
+echo
+read -r -p "Press Return to close..." _
