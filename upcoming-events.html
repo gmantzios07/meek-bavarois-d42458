@@ -540,31 +540,55 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
 
 <style id="erpl-upcoming-gallery-styles">
 /* ERPL_UPCOMING_EVENTS_GALLERY_V1 */
-.ue-gallery-intro {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  border-bottom: 1px solid var(--rule);
+.ue-gallery-hero {
+  display: block;
+  min-height: 0;
+  padding: clamp(48px, 6vw, 88px) var(--pad) clamp(24px, 3vw, 42px);
+  border-bottom: 0;
+  background: var(--paper);
+  color: var(--ink);
 }
-.ue-gallery-intro > * { padding: 30px 34px; }
-.ue-gallery-intro > :first-child { border-right: 1px solid var(--rule); }
-.ue-gallery-intro h2 {
-  margin: 10px 0 0;
-  max-width: 12ch;
-  font-family: "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
-  font-size: clamp(3rem, 7.2vw, 7.4rem);
+.ue-gallery-hero h1 {
+  margin: clamp(34px, 4.5vw, 62px) 0 0;
+  max-width: none;
+  font-family: var(--display);
+  font-size: clamp(6rem, 15vw, 14rem);
   font-stretch: condensed;
   font-weight: 900;
-  letter-spacing: -.065em;
-  line-height: .79;
+  letter-spacing: -.075em;
+  line-height: .70;
   text-transform: uppercase;
 }
-.ue-gallery-intro p {
-  margin: 28px 0 0;
-  max-width: 43rem;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(1.05rem, 1.55vw, 1.45rem);
-  line-height: 1.48;
+.ue-gallery-hero h1 span {
+  display: block;
+  white-space: nowrap;
 }
+.ue-gallery-hero h1 .outline {
+  color: transparent;
+  -webkit-text-stroke: clamp(1.5px, .16vw, 2.5px) var(--ink);
+}
+.ue-gallery-hero-meta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: clamp(30px, 6vw, 90px);
+  margin-top: clamp(32px, 4vw, 56px);
+}
+.ue-gallery-hero-deck {
+  max-width: 57rem;
+  margin: 0;
+  font-size: clamp(1.05rem, 1.8vw, 1.5rem);
+  line-height: 1.34;
+  letter-spacing: -.018em;
+}
+.ue-gallery-hero .ue-hero-foot {
+  min-width: 230px;
+  margin: 0;
+  padding-top: 13px;
+  border-top: var(--rule);
+  color: var(--ink);
+}
+.ue-gallery-hero + .ue-strip { border-top: var(--rule); }
 .ue-gallery-card {
   color: inherit;
   display: grid;
@@ -683,28 +707,6 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
   letter-spacing: .075em;
   text-transform: uppercase;
 }
-.ue-gallery-note {
-  display: grid;
-  grid-template-columns: 1fr 2fr 150px;
-  border-bottom: 1px solid var(--rule);
-}
-.ue-gallery-note > * { padding: 27px 32px; }
-.ue-gallery-note > * + * { border-left: 1px solid var(--rule); }
-.ue-gallery-note h3 {
-  margin: 0;
-  font-size: .8rem;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-}
-.ue-gallery-note p { margin: 0; max-width: 55rem; font: 1rem/1.5 Georgia, serif; }
-.ue-gallery-note .count {
-  display: grid;
-  place-items: center;
-  color: var(--red);
-  font-size: 3.5rem;
-  font-weight: 900;
-  letter-spacing: -.08em;
-}
 .ue-detail-nav {
   display: grid;
   grid-template-columns: 1fr auto;
@@ -760,12 +762,17 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
   .ue-gallery-art { grid-column: 1 / -1; min-height: 250px; border-left: 0; border-top: 1px solid var(--rule); }
   .ue-gallery-art.poster { min-height: 420px; }
   .ue-gallery-copy { padding: 32px; }
-  .ue-gallery-note { grid-template-columns: 1fr 2fr 110px; }
 }
 @media (max-width: 700px) {
-  .ue-gallery-intro { grid-template-columns: 1fr; }
-  .ue-gallery-intro > :first-child { border-right: 0; border-bottom: 1px solid var(--rule); }
-  .ue-gallery-intro > * { padding: 24px 20px; }
+  .ue-gallery-hero { padding: 40px 18px 24px; }
+  .ue-gallery-hero h1 {
+    margin-top: 32px;
+    font-size: clamp(3.75rem, 20vw, 6rem);
+    line-height: .75;
+  }
+  .ue-gallery-hero h1 .outline { -webkit-text-stroke-width: 1.4px; }
+  .ue-gallery-hero-meta { grid-template-columns: 1fr; gap: 25px; margin-top: 30px; }
+  .ue-gallery-hero .ue-hero-foot { min-width: 0; width: 100%; }
   .ue-gallery-card { grid-template-columns: 78px 1fr; }
   .ue-gallery-date { padding: 22px 14px; }
   .ue-gallery-date .day { font-size: 3.8rem; }
@@ -774,10 +781,6 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
   .ue-gallery-copy .summary { font-size: .96rem; }
   .ue-gallery-art { min-height: 210px; }
   .ue-gallery-art.poster { min-height: 390px; }
-  .ue-gallery-note { grid-template-columns: 1fr; }
-  .ue-gallery-note > * { padding: 22px 20px; }
-  .ue-gallery-note > * + * { border-left: 0; border-top: 1px solid var(--rule); }
-  .ue-gallery-note .count { justify-content: start; }
   .ue-detail-nav { grid-template-columns: 1fr; }
   .ue-detail-nav a,
   .ue-detail-nav span { padding: 17px 20px; }
@@ -815,13 +818,11 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
 <main class="ue-page">
   <div class="ue-caveat"><strong>Community noticeboard</strong><span>ERPL uses this page to promote events by friends, collaborators, and allied communities. Unless explicitly stated otherwise, listings are not organized by ERPL.</span></div>
 
-  <section class="ue-hero" aria-labelledby="upcoming-title">
-    <div>
-      <span class="ue-kicker">ERPL / Community noticeboard</span>
-      <h1 id="upcoming-title">Upcoming<br>Events</h1>
-    </div>
-    <div class="ue-hero-side">
-      <p>A chronological guide to the talks, screenings, performances, and conversations gathering around the Lab.</p>
+  <section class="ue-hero ue-gallery-hero" aria-labelledby="upcoming-title">
+    <span class="ue-kicker">ERPL / Community noticeboard</span>
+    <h1 id="upcoming-title"><span>Upcoming</span><span class="outline">Events</span></h1>
+    <div class="ue-gallery-hero-meta">
+      <p class="ue-gallery-hero-deck">A chronological guide to the talks, screenings, performances, and conversations gathering around the Lab.</p>
       <div class="ue-hero-foot"><span>Fall 2026</span><span>03 events</span></div>
     </div>
   </section>
@@ -836,17 +837,6 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
       <span>09 NOV / Sonny-Ray Day Rider</span><b>◆</b>
     </div>
   </div>
-
-  <section class="ue-gallery-intro" aria-labelledby="programme-title">
-    <div>
-      <span class="ue-kicker">01 / Fall programme</span>
-      <h2 id="programme-title">Explore<br>the events</h2>
-    </div>
-    <div>
-      <span class="ue-kicker">Select a panel</span>
-      <p>Each event now has a dedicated page with its complete feature, programme information, participants, and registration links. Choose an event below to read the full details.</p>
-    </div>
-  </section>
 
   <section aria-label="Upcoming events in chronological order">
     <a class="ue-gallery-card" href="upcoming-event-maya-political-ontology.html" aria-label="View A Journey into Indigenous Maya Political Ontology and Epistemology">
@@ -905,12 +895,6 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
         <span class="tag">Music / Talk</span>
       </div>
     </a>
-  </section>
-
-  <section class="ue-gallery-note" aria-label="How to use the events gallery">
-    <h3>One programme,<br>three dedicated pages.</h3>
-    <p>The panels are ordered by date. Each one opens a complete event feature and includes simple previous, next, and programme-index navigation so visitors can move through the series without losing their place.</p>
-    <div class="count" aria-label="Three events">03</div>
   </section>
 
   <footer class="ue-footer"><span>Ethnographic Research &amp; Practice Lab · Mount Royal University</span><a href="index.html#contact">Contact ERPL</a></footer>
