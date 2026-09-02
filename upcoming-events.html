@@ -116,6 +116,228 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
   .topbar{gap:10px}.brand-logo{width:45px}.brand-wordmark{font-size:.59rem;line-height:1.02;letter-spacing:.04em;max-width:165px}.ue-hero h1{font-size:clamp(4.25rem,21vw,6.4rem)}.ue-hero-copy{min-height:540px}.ue-hero-foot{flex-direction:column;align-items:flex-start;margin-top:48px}.ue-poster{min-height:510px}.ue-copy h2{font-size:clamp(3rem,16vw,5.5rem)}.ue-supporter{min-height:160px}.ue-footer{flex-direction:column}
 }
 </style>
+
+
+<style id="erpl-upcoming-events-v4-refinements">
+/* ============================================================
+   UPCOMING EVENTS — V4 refinement
+   1) Preserve the complete event image rather than cropping it.
+   2) Match the current blue/red ERPL navigation lockup.
+   3) Give the community-noticeboard note greater visual presence.
+   ============================================================ */
+
+/* --- Current ERPL navigation identity --- */
+.topbar{
+  grid-template-columns:1fr auto !important;
+  padding:9px var(--pad) !important;
+  background:rgba(242,239,230,.94) !important;
+  backdrop-filter:blur(12px) !important;
+}
+.brand{
+  gap:13px !important;
+  min-width:0;
+}
+.brand-logo{
+  width:70px !important;
+  height:auto !important;
+  flex:0 0 auto;
+}
+.brand-wordmark{
+  display:flex !important;
+  align-items:baseline !important;
+  gap:.72em !important;
+  max-width:none !important;
+  color:#0b568f !important;
+  font-family:"Helvetica Neue",Helvetica,Arial,sans-serif !important;
+  font-size:clamp(.72rem,.78vw,.86rem) !important;
+  font-weight:600 !important;
+  line-height:1.05 !important;
+  letter-spacing:.145em !important;
+  text-transform:uppercase !important;
+  white-space:nowrap !important;
+  -webkit-text-stroke:0 !important;
+  text-rendering:geometricPrecision;
+}
+.brand-wordmark .brand-main,
+.brand-wordmark > span:first-child{
+  display:inline !important;
+  color:#0b568f !important;
+  white-space:nowrap !important;
+}
+.brand-wordmark .brand-plus{
+  color:#e2462e !important;
+  font-weight:800 !important;
+  letter-spacing:0 !important;
+  margin:0 .02em !important;
+}
+.brand-wordmark .brand-mru{
+  display:inline !important;
+  color:#0b568f !important;
+  font-size:.78em !important;
+  font-weight:650 !important;
+  letter-spacing:.13em !important;
+  white-space:nowrap !important;
+}
+.nav{
+  gap:22px !important;
+}
+.nav a{
+  font-family:var(--sans) !important;
+  font-size:.78rem !important;
+  font-weight:800 !important;
+  line-height:1 !important;
+  letter-spacing:.12em !important;
+  text-transform:uppercase !important;
+  padding:7px 0 !important;
+}
+
+/* --- Community noticeboard: stronger but still concise --- */
+.ue-caveat{
+  display:grid !important;
+  grid-template-columns:clamp(175px,18vw,255px) 1fr !important;
+  gap:0 !important;
+  padding:0 !important;
+  background:var(--paper) !important;
+  border-bottom:var(--rule) !important;
+  align-items:stretch;
+}
+.ue-caveat strong{
+  display:flex !important;
+  align-items:center;
+  padding:20px var(--pad) !important;
+  background:var(--blue) !important;
+  color:var(--white) !important;
+  font:800 .68rem/1.25 var(--mono) !important;
+  letter-spacing:.14em !important;
+  text-transform:uppercase !important;
+}
+.ue-caveat span{
+  display:flex !important;
+  align-items:center;
+  max-width:80ch !important;
+  padding:18px clamp(22px,3vw,44px) !important;
+  font-size:clamp(1.03rem,1.35vw,1.28rem) !important;
+  line-height:1.35 !important;
+  letter-spacing:-.012em !important;
+  font-weight:560 !important;
+}
+
+/* --- Featured photograph: full image, no face crop, clean presentation --- */
+.ue-poster{
+  min-height:0 !important;
+  aspect-ratio:4 / 5 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  padding:clamp(105px,11vw,155px) clamp(22px,3.2vw,46px) clamp(78px,8vw,108px) !important;
+  background:
+    linear-gradient(90deg,var(--blue) 0 13%,transparent 13% 100%),
+    linear-gradient(180deg,var(--paper2) 0 72%,var(--ink) 72% 100%) !important;
+  overflow:hidden !important;
+}
+.ue-poster .fallback{
+  z-index:0;
+}
+.ue-poster img{
+  position:relative !important;
+  inset:auto !important;
+  z-index:2 !important;
+  width:min(100%,760px) !important;
+  height:auto !important;
+  max-height:none !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+  filter:none !important;
+  transform:none !important;
+  image-rendering:auto !important;
+  box-shadow:0 0 0 1.5px var(--ink), 14px 14px 0 var(--yellow) !important;
+}
+.ue-poster::after{
+  display:none !important;
+}
+.ue-date{
+  z-index:4 !important;
+}
+.ue-photo-note{
+  z-index:4 !important;
+  bottom:19px !important;
+  color:var(--paper) !important;
+}
+
+@media(max-width:1050px){
+  .brand{gap:10px !important}
+  .brand-logo{width:60px !important}
+  .brand-wordmark{
+    font-size:.68rem !important;
+    letter-spacing:.115em !important;
+    gap:.55em !important;
+  }
+}
+@media(max-width:860px){
+  .topbar{grid-template-columns:1fr auto !important}
+  .brand-logo{width:54px !important}
+  .brand-wordmark{
+    font-size:.62rem !important;
+    letter-spacing:.09em !important;
+    gap:.45em !important;
+  }
+  .ue-caveat{grid-template-columns:1fr !important}
+  .ue-caveat strong{padding:13px var(--pad) !important}
+  .ue-caveat span{padding:18px var(--pad) 21px !important}
+  .ue-poster{
+    aspect-ratio:auto !important;
+    min-height:0 !important;
+    padding:112px 22px 82px !important;
+  }
+}
+@media(max-width:720px){
+  .brand{gap:9px !important}
+  .brand-logo{width:52px !important}
+  .brand-wordmark{
+    display:block !important;
+    max-width:215px !important;
+    font-size:.62rem !important;
+    line-height:1.18 !important;
+    letter-spacing:.095em !important;
+    white-space:normal !important;
+  }
+  .brand-wordmark .brand-main,
+  .brand-wordmark > span:first-child{
+    display:block !important;
+    white-space:normal !important;
+  }
+  .brand-wordmark .brand-mru{
+    display:block !important;
+    margin-top:3px !important;
+    font-size:.72em !important;
+    letter-spacing:.12em !important;
+  }
+}
+@media(max-width:560px){
+  .ue-poster{
+    padding:106px 16px 78px !important;
+    background:
+      linear-gradient(90deg,var(--blue) 0 10%,transparent 10% 100%),
+      linear-gradient(180deg,var(--paper2) 0 72%,var(--ink) 72% 100%) !important;
+  }
+  .ue-poster img{
+    width:100% !important;
+    box-shadow:0 0 0 1.5px var(--ink), 9px 9px 0 var(--yellow) !important;
+  }
+  .ue-date{min-width:155px !important;padding:15px 18px 13px !important}
+  .ue-date .d{font-size:5rem !important}
+  .ue-photo-note{left:14px !important;right:14px !important;bottom:16px !important}
+  .ue-caveat span{font-size:1rem !important}
+}
+@media(max-width:390px){
+  .brand-logo{width:48px !important}
+  .brand-wordmark{
+    max-width:180px !important;
+    font-size:.57rem !important;
+    letter-spacing:.075em !important;
+  }
+}
+</style>
 </head>
 <body>
 <header class="topbar">
