@@ -338,6 +338,103 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
   }
 }
 </style>
+
+
+<style id="erpl-upcoming-events-skoden-v1">
+/* ============================================================
+   UPCOMING EVENTS — #skoden addition
+   Keeps the established ERPL Bauhaus/Japanese-modernist language
+   while giving the supplied portrait poster a full, uncropped frame.
+   ============================================================ */
+
+.ue-event-skoden .ue-copy h2{
+  max-width:12ch;
+  font-size:clamp(3.15rem,6.2vw,6.7rem);
+}
+.ue-event-skoden .ue-standfirst{max-width:29ch}
+.ue-poster-skoden{
+  aspect-ratio:3 / 4 !important;
+  min-height:0 !important;
+  padding:clamp(118px,11vw,150px) clamp(26px,4vw,54px) clamp(72px,7vw,98px) !important;
+  background:
+    linear-gradient(90deg,var(--red) 0 7%,transparent 7% 100%),
+    linear-gradient(180deg,#f2dfcd 0 77%,var(--ink) 77% 100%) !important;
+}
+.ue-poster-skoden img{
+  width:min(89%,670px) !important;
+  height:auto !important;
+  object-fit:contain !important;
+  filter:none !important;
+  box-shadow:0 0 0 1.5px var(--ink), 14px 14px 0 var(--blue) !important;
+}
+.ue-poster-skoden .ue-date{background:var(--yellow) !important}
+.ue-poster-skoden .ue-photo-note{color:var(--paper) !important}
+
+.ue-skoden-panel{border-bottom:var(--rule)}
+.ue-panel-grid{display:grid;grid-template-columns:1.05fr .95fr;border-bottom:var(--rule)}
+.ue-panel-copy{padding:clamp(48px,6vw,88px) var(--pad);border-right:var(--rule);background:var(--paper)}
+.ue-panel-copy h3,.ue-runofshow h3{
+  margin:22px 0 24px;
+  font:900 clamp(3rem,5.8vw,6rem)/.82 var(--display);
+  letter-spacing:-.06em;
+  text-transform:uppercase;
+}
+.ue-panel-copy h3{max-width:10ch}
+.ue-panel-copy>p{max-width:66ch;font-size:1.04rem}
+.ue-panel-focus{
+  margin:30px 0 0;
+  padding:22px 0 0;
+  border-top:var(--rule);
+  font-size:1.08rem;
+  line-height:1.42;
+}
+.ue-panel-people{margin-top:34px;border-top:var(--rule)}
+.ue-panel-person{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:16px 0;border-bottom:var(--rule);align-items:start}
+.ue-panel-person .role{font:700 .61rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.ue-panel-person strong{display:block;font-size:1.02rem;line-height:1.25}
+.ue-panel-person span:last-child{display:block;margin-top:4px;font-size:.92rem;line-height:1.38}
+
+.ue-runofshow{padding:clamp(48px,6vw,88px) var(--pad);background:var(--ink);color:var(--paper)}
+.ue-runofshow h3{color:var(--yellow);max-width:8ch}
+.ue-runofshow .ue-mini{color:var(--paper)}
+.ue-runofshow-note{max-width:46ch;margin:0 0 28px;color:var(--mist);font-size:.92rem}
+.ue-timeline{border-top:1px solid rgba(241,238,228,.42)}
+.ue-timeline-row{display:grid;grid-template-columns:86px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid rgba(241,238,228,.28)}
+.ue-timeline-row .dur{font:700 .61rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--yellow)}
+.ue-timeline-row strong{font-size:1rem;line-height:1.3}
+.ue-timeline-row:last-child .dur{color:var(--paper)}
+
+.ue-skoden-organizers{display:grid;grid-template-columns:.82fr 1.18fr;border-bottom:var(--rule)}
+.ue-skoden-organizers .label{
+  padding:clamp(38px,5vw,68px) var(--pad);
+  background:var(--blue);
+  color:var(--white);
+}
+.ue-skoden-organizers .label h3{
+  margin:20px 0 0;
+  font:900 clamp(2.7rem,5vw,5.3rem)/.83 var(--display);
+  letter-spacing:-.055em;
+  text-transform:uppercase;
+  max-width:8ch;
+}
+.ue-skoden-organizers .body{padding:clamp(38px,5vw,68px) var(--pad);background:var(--paper2)}
+.ue-skoden-organizers .body p{max-width:66ch;font-size:1.03rem}
+.ue-skoden-organizers .names{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.ue-skoden-organizers .names span{padding:7px 9px;border:var(--rule);font:700 .61rem var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--paper)}
+
+@media(max-width:860px){
+  .ue-panel-grid,.ue-skoden-organizers{grid-template-columns:1fr}
+  .ue-panel-copy{border-right:0;border-bottom:var(--rule)}
+  .ue-poster-skoden{aspect-ratio:auto !important;padding:112px 22px 82px !important}
+}
+@media(max-width:560px){
+  .ue-event-skoden .ue-copy h2{font-size:clamp(2.9rem,15vw,5.2rem)}
+  .ue-poster-skoden{padding:104px 16px 76px !important}
+  .ue-poster-skoden img{width:100% !important;box-shadow:0 0 0 1.5px var(--ink),9px 9px 0 var(--blue) !important}
+  .ue-panel-person{grid-template-columns:1fr;gap:5px}
+  .ue-timeline-row{grid-template-columns:72px 1fr}
+}
+</style>
 </head>
 <body>
 <header class="topbar">
@@ -367,17 +464,86 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
         <h1><span>Up</span><span class="ghost">coming</span><span>Events</span></h1>
         <p class="ue-hero-deck">Talks, performances, screenings, gatherings, and public scholarship worth making room for.</p>
       </div>
-      <div class="ue-hero-foot"><span>ERPL / Mount Royal University</span><span>Event 01 / November 2026</span></div>
+      <div class="ue-hero-foot"><span>ERPL / Mount Royal University</span><span>02 events / September + November 2026</span></div>
     </div>
     <div class="ue-hero-art" aria-hidden="true">
-      <div class="sun"></div><div class="blue-plane"></div><div class="yellow-bar"></div><div class="ink-line"></div><div class="enso"></div><div class="vertical">Music / relation / public life / encounter</div>
+      <div class="sun"></div><div class="blue-plane"></div><div class="yellow-bar"></div><div class="ink-line"></div><div class="enso"></div><div class="vertical">Film / conversation / performance / public life</div>
     </div>
   </section>
 
-  <div class="ue-strip"><span>FREE EVENT / BLACKFOOT SONGMAKING / LIVE PERFORMANCE / CONVERSATION / THE JELLYBEAN COLLECTIVE / NOVEMBER 09 / 2026 /</span></div>
+  <div class="ue-strip"><span>SEPTEMBER 22 / #SKODEN / DOCUMENTARY SCREENING / PANEL DISCUSSION / JOURNEY TO INDIGENIZING / JENKINS THEATRE / 1–3 PM /</span></div>
 
-  <section>
-    <div class="ue-section-head"><div class="ue-index">01 / Featured event</div><div><h2>On the horizon</h2></div></div>
+  <!-- ERPL_SKODEN_EVENT_START -->
+  <section id="skoden">
+    <div class="ue-section-head"><div class="ue-index">01 / Next event</div><div><h2>September 22</h2></div></div>
+    <article class="ue-event ue-event-skoden">
+      <div class="ue-poster ue-poster-skoden">
+        <div class="fallback">#skoden</div>
+        <img src="assets/skoden-poster.webp" alt="Poster for #skoden: Reclaiming a Meme, Reclaiming a Life, a screening and panel discussion on September 22 from 1 to 3 p.m. in Jenkins Theatre." loading="eager">
+        <div class="ue-date"><div class="m">September</div><div class="d">22</div><div class="y">2026 / Tuesday</div></div>
+        <div class="ue-photo-note"><span>Event poster / Journey to Indigenizing</span><span>Jenkins Theatre</span></div>
+      </div>
+      <div class="ue-copy">
+        <div class="ue-badges"><span class="ue-badge red">Screening + panel</span><span class="ue-badge blue">75 min documentary</span></div>
+        <h2><em>#skoden</em> — Reclaiming a Meme, Reclaiming a Life</h2>
+        <p class="ue-standfirst">A documentary screening and public conversation about digital culture, memory, documentary ethics, and Indigenous-led reclamation.</p>
+        <div class="ue-meta">
+          <div>Date<strong>Tuesday, September 22, 2026</strong></div>
+          <div>Time<strong>1:00–3:00 p.m.</strong></div>
+          <div>Place<strong>Jenkins Theatre · Mount Royal University</strong></div>
+        </div>
+        <p>Through interviews, archival searching, community testimony, and on-the-ground remembering, <em>#skoden</em> traces the rise of the “skoden” meme while working to recover Pernell Bad Arm’s humanity from the image that circulated in his place.</p>
+        <p>Director Damien Eagle Bear refrains from reproducing the meme. Instead, the film foregrounds family, friends, community members, and the social worlds that shaped Pernell’s life in Lethbridge, while attending to the structural forces — residential school, poverty, addiction, and housing instability — that rendered him both visible and invisible.</p>
+        <div class="ue-quote"><div class="mark" aria-hidden="true"></div><p>The film asks what changes when a person made into an online symbol is returned to story, relation, grief, and community memory.</p></div>
+        <div class="ue-cta-row">
+          <a class="ue-cta primary" href="https://www.calgaryundergroundfilm.org/cuff-docs/2025/skoden/" target="_blank" rel="noopener">Film details ↗</a>
+          <a class="ue-cta" href="#skoden-panel">Panel + program ↓</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="ue-skoden-panel" id="skoden-panel">
+    <div class="ue-section-head"><div class="ue-index">02 / Panel + program</div><div><h2>After the screening</h2></div></div>
+    <div class="ue-panel-grid">
+      <div class="ue-panel-copy">
+        <div class="ue-mini">Skoden — Reclaiming a Meme, Reclaiming a Life</div>
+        <h3>Reparative storytelling</h3>
+        <p>Facilitated by Vicki Bouvier, the conversation turns to documentary ethics, digital culture, community-centred filmmaking, and the responsibilities involved in reclaiming a life from a meme.</p>
+        <p class="ue-panel-focus">The panel will discuss the decision not to reproduce the meme, the methods used to recover Pernell Bad Arm’s story, collaboration with family and community, and the film’s effort to shift how Indigenous people are represented online and offline.</p>
+        <div class="ue-panel-people" aria-label="Panel participants">
+          <div class="ue-panel-person"><span class="role">Facilitator</span><div><strong>Vicki Bouvier</strong><span>MRU faculty</span></div></div>
+          <div class="ue-panel-person"><span class="role">Director</span><div><strong>Damien Eagle Bear</strong><span>Kainai filmmaker and director of <em>#skoden</em></span></div></div>
+          <div class="ue-panel-person"><span class="role">Panellist</span><div><strong>Mark Brave Rock</strong><span>Friend of Pernell Bad Arm and featured in the film</span></div></div>
+          <div class="ue-panel-person"><span class="role">Panellist</span><div><strong>Joe Boysis</strong><span>Sociology student</span></div></div>
+        </div>
+      </div>
+      <div class="ue-runofshow">
+        <div class="ue-mini">Approximate program sequence</div>
+        <h3>Watch. Talk. Gather.</h3>
+        <p class="ue-runofshow-note">The organizers supplied the following segment lengths. They are presented as an approximate sequence within the advertised 1–3 p.m. event window, followed by a small reception.</p>
+        <div class="ue-timeline">
+          <div class="ue-timeline-row"><span class="dur">5 min</span><strong>Welcome + land acknowledgment</strong></div>
+          <div class="ue-timeline-row"><span class="dur">10 min</span><strong>Director remarks</strong></div>
+          <div class="ue-timeline-row"><span class="dur">75 min</span><strong>Screening of <em>#skoden</em></strong></div>
+          <div class="ue-timeline-row"><span class="dur">25 min</span><strong>Panel conversation</strong></div>
+          <div class="ue-timeline-row"><span class="dur">15 min</span><strong>Audience Q&amp;A</strong></div>
+          <div class="ue-timeline-row"><span class="dur">After</span><strong>Small reception</strong></div>
+        </div>
+      </div>
+    </div>
+    <div class="ue-skoden-organizers">
+      <div class="label"><div class="ue-mini">Presented during</div><h3>Journey to Indigenizing</h3></div>
+      <div class="body">
+        <p>This screening and discussion is organized by MRU colleagues as part of the Journey to Indigenizing. ERPL is featuring it here as a community event of particular relevance to questions of representation, public memory, Indigenous storytelling, and ethical research practice.</p>
+        <div class="names" aria-label="Event organizers"><span>D.A. Dirks</span><span>Vicki Bouvier</span><span>Mary-Lee Mulholland</span></div>
+      </div>
+    </div>
+  </section>
+<!-- ERPL_SKODEN_EVENT_END -->
+
+<section>
+    <div class="ue-section-head"><div class="ue-index">03 / November event</div><div><h2>Also on the horizon</h2></div></div>
     <article class="ue-event">
       <div class="ue-poster">
         <div class="fallback">Sonny-Ray<br>Day Rider</div>
@@ -386,7 +552,7 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
         <div class="ue-photo-note"><span>Event image / MRU Theatre Tickets</span><span>Calgary</span></div>
       </div>
       <div class="ue-copy">
-        <div class="ue-badges"><span class="ue-badge red">Featured</span><span class="ue-badge blue">Free admission</span></div>
+        <div class="ue-badges"><span class="ue-badge red">Also upcoming</span><span class="ue-badge blue">Free admission</span></div>
         <h2>An Afternoon with <em>Sonny-Ray Day Rider</em></h2>
         <p class="ue-standfirst">Conversation and live music with the Blackfoot songmaker and composer from the Kainai Blood Tribe.</p>
         <div class="ue-meta">
@@ -415,7 +581,7 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
   </section>
 
   <section class="ue-credits" id="organizers">
-    <div class="ue-section-head"><div class="ue-index">02 / Organizers + support</div><div><h2>Made possible by</h2></div></div>
+    <div class="ue-section-head"><div class="ue-index">04 / Organizers + support</div><div><h2>Made possible by</h2></div></div>
     <div class="ue-credit-grid">
       <div class="ue-organizer">
         <div class="ue-mini">Organized by</div>
