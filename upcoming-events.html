@@ -695,6 +695,8 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
 .ue-gallery-card:focus-visible .ue-gallery-art img { transform: scale(1.025); }
 .ue-gallery-art.poster { background: #e8ded0; }
 .ue-gallery-art.poster img { object-fit: contain; padding: 18px; }
+.ue-gallery-art.poster.resisting { background: #3e3a34; }
+.ue-gallery-art.poster.resisting img { padding: 14px; }
 .ue-gallery-art.sonny img { object-position: center 24%; }
 .ue-gallery-art .tag {
   position: absolute;
@@ -823,7 +825,7 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
     <h1 id="upcoming-title"><span>Upcoming</span><span class="outline">Events</span></h1>
     <div class="ue-gallery-hero-meta">
       <p class="ue-gallery-hero-deck">A chronological guide to the talks, screenings, performances, and conversations gathering around the Lab.</p>
-      <div class="ue-hero-foot"><span>Fall 2026</span><span>03 events</span></div>
+      <div class="ue-hero-foot"><span>Fall 2026</span><span>04 events</span></div>
     </div>
   </section>
 
@@ -831,9 +833,11 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
     <div class="ue-ticker">
       <span>21 SEP / Maya political ontology</span><b>◆</b>
       <span>22 SEP / #skoden screening + panel</span><b>◆</b>
+      <span>08 OCT / Resisting Fascism</span><b>◆</b>
       <span>09 NOV / Sonny-Ray Day Rider</span><b>◆</b>
       <span>21 SEP / Maya political ontology</span><b>◆</b>
       <span>22 SEP / #skoden screening + panel</span><b>◆</b>
+      <span>08 OCT / Resisting Fascism</span><b>◆</b>
       <span>09 NOV / Sonny-Ray Day Rider</span><b>◆</b>
     </div>
   </div>
@@ -877,11 +881,30 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
       </div>
     </a>
 
+    <a class="ue-gallery-card" href="upcoming-event-resisting-fascism.html" aria-label="View Resisting Fascism keynote and panel">
+      <div class="ue-gallery-date">
+        <span class="month">Oct / Thu</span>
+        <span class="day">08</span>
+        <span class="index">03 / 2026</span>
+      </div>
+      <div class="ue-gallery-copy">
+        <p class="eyebrow">Keynote + panel / Registration open</p>
+        <h3>Resisting Fascism</h3>
+        <p class="summary">A two-part public programme featuring a keynote by Rinaldo Walcott and an afternoon panel with Jeremy Appel, Eva Jewell, Kayla Preston, and Marcello Di Cintio.</p>
+        <p class="meta">Keynote 11:30 a.m. · Panel 2:00 p.m. · Ideas Lounge (EL1270)</p>
+        <span class="open">View event →</span>
+      </div>
+      <div class="ue-gallery-art poster resisting">
+        <img src="assets/resisting-fascism-poster.webp" alt="Poster for the Resisting Fascism keynote and panel on October 8, 2026">
+        <span class="tag">Keynote / Panel</span>
+      </div>
+    </a>
+
     <a class="ue-gallery-card" href="upcoming-event-sonny-ray-day-rider.html" aria-label="View Journey to the Indigenous Avant-Garde with Sonny-Ray Day Rider">
       <div class="ue-gallery-date">
         <span class="month">Nov / Mon</span>
         <span class="day">09</span>
-        <span class="index">03 / 2026</span>
+        <span class="index">04 / 2026</span>
       </div>
       <div class="ue-gallery-copy">
         <p class="eyebrow">Conversation + live music / Free admission</p>
@@ -901,8 +924,8 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
 </main>
 
 <script>
-const menu = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.nav-links');
+const menu = document.querySelector('.menu');
+const nav = document.querySelector('.nav');
 if (menu && nav) {
   menu.addEventListener('click', () => {
     const open = nav.classList.toggle('open');
