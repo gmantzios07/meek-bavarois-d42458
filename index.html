@@ -1284,122 +1284,6 @@ img,svg,video,iframe{max-width:100%}
   }
 }
 </style>
-
-
-<style id="home-collapsible-sections">
-.home-collapsible{
-  display:block;
-  margin:0;
-  padding:0;
-}
-.home-collapsible > summary.section-head{
-  list-style:none;
-  cursor:pointer;
-  user-select:none;
-  -webkit-user-select:none;
-  transition:background .18s ease;
-}
-.home-collapsible > summary.section-head::-webkit-details-marker{display:none}
-.home-collapsible > summary.section-head::marker{content:""}
-.home-collapsible > summary.section-head:hover{
-  background:var(--white);
-}
-.home-collapsible > summary.section-head:focus-visible{
-  outline:3px solid var(--blue);
-  outline-offset:-3px;
-}
-.home-collapsible:not([open]) > summary.section-head{
-  border-bottom:0;
-}
-.home-collapsible .section-title{
-  justify-content:space-between;
-  gap:24px;
-  min-width:0;
-}
-.home-collapsible .section-title h2{
-  min-width:0;
-}
-.collapse-mark{
-  position:relative;
-  flex:0 0 48px;
-  width:48px;
-  height:48px;
-  border:var(--line);
-  background:var(--paper);
-  transition:background .18s ease,transform .18s ease;
-}
-.collapse-mark::before,
-.collapse-mark::after{
-  content:"";
-  position:absolute;
-  left:50%;
-  top:50%;
-  width:20px;
-  height:2px;
-  background:var(--ink);
-  transform:translate(-50%,-50%);
-  transform-origin:center;
-  transition:transform .2s ease,opacity .2s ease;
-}
-.collapse-mark::after{
-  transform:translate(-50%,-50%) rotate(90deg);
-}
-.home-collapsible[open] .collapse-mark{
-  background:var(--yellow);
-}
-.home-collapsible[open] .collapse-mark::after{
-  transform:translate(-50%,-50%) rotate(90deg) scaleX(0);
-  opacity:0;
-}
-.home-collapsible > summary.section-head:hover .collapse-mark{
-  background:var(--yellow);
-}
-.home-collapsible[open] > .research-home-list,
-.home-collapsible[open] > .dispatch-wrap{
-  animation:home-section-reveal .24s ease both;
-}
-@keyframes home-section-reveal{
-  from{opacity:0;transform:translateY(-8px)}
-  to{opacity:1;transform:none}
-}
-
-@media(max-width:700px){
-  .home-collapsible .section-title{
-    gap:12px;
-  }
-  .collapse-mark{
-    flex-basis:38px;
-    width:38px;
-    height:38px;
-  }
-  .collapse-mark::before,
-  .collapse-mark::after{
-    width:16px;
-  }
-}
-
-@media(max-width:380px){
-  .collapse-mark{
-    flex-basis:34px;
-    width:34px;
-    height:34px;
-  }
-}
-
-@media(prefers-reduced-motion:reduce){
-  .home-collapsible[open] > .research-home-list,
-  .home-collapsible[open] > .dispatch-wrap{
-    animation:none;
-  }
-  .collapse-mark,
-  .collapse-mark::before,
-  .collapse-mark::after{
-    transition:none;
-  }
-}
-</style>
-
-
 <style id="nav-brand-lockup-match">
 /* Navigation wordmark adapted from the blue/red typographic lockup used
    beneath the ERPL logo in the homepage contact section. */
@@ -1622,93 +1506,10 @@ img,svg,video,iframe{max-width:100%}
 </article>
 </div>
 </section>
-<section id="projects">
-<details class="home-collapsible">
-<summary class="section-head">
-<div class="section-index">03 / Research</div>
-<div class="section-title"><h2>Projects in motion</h2><span class="collapse-mark" aria-hidden="true"></span></div>
-</summary>
-<div class="research-home-list">
-<a class="research-home-link rhl-1 reveal" href="research-financialization-migration-housing.html">
-<h3>Financialization of migration + housing</h3>
-<span><svg class="ui-arrow-svg ui-arrow-ne" data-dir="ne" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16L16 4M8 4H16V12"/></svg></span>
-</a>
-<a class="research-home-link rhl-2 reveal" href="research-first-in-family.html">
-<h3>First-in-Family at MRU</h3>
-<span><svg class="ui-arrow-svg ui-arrow-ne" data-dir="ne" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16L16 4M8 4H16V12"/></svg></span>
-</a>
-<a class="research-home-link rhl-3 reveal" href="research-socioecologies-migration.html">
-<h3>Socioecologies &amp; Economies of Migration</h3>
-<span><svg class="ui-arrow-svg ui-arrow-ne" data-dir="ne" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16L16 4M8 4H16V12"/></svg></span>
-</a>
-<a class="research-home-link research-home-all reveal" href="research.html">
-<h3>View all Research</h3>
-<span><svg class="ui-arrow-svg ui-arrow-right" data-dir="right" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 10H16M11 5L16 10L11 15"/></svg></span>
-</a>
-</div>
-</details>
-</section>
-<section id="dispatches">
-<details class="home-collapsible">
-<summary class="section-head">
-<div class="section-index">04 / Dispatches</div>
-<div class="section-title"><h2>Public work / field signals</h2><span class="collapse-mark" aria-hidden="true"></span></div>
-</summary>
-<div class="dispatch-wrap">
-<aside class="dispatch-aside"><div class="big"><svg class="ui-arrow-svg ui-arrow-right" data-dir="right" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 10H16M11 5L16 10L11 15"/></svg></div></aside>
-<div class="dispatch-list">
-<a class="dispatch reveal" href="new-blood.html">
-<div class="dispatch-date">3 Mar 2026</div>
-<div><h3>New Blood at MRU</h3><p>AAMRU and the Iniskim Centre bring <em>New Blood</em> back to the Nickel Theatre — a performance of poetry, music, contemporary and traditional dance inspired by the life of Siksika leader Vincent Yellow Old Woman.</p></div>
-<div class="dispatch-arrow"><svg class="ui-arrow-svg ui-arrow-ne" data-dir="ne" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16L16 4M8 4H16V12"/></svg></div>
-</a>
-<a class="dispatch reveal" href="phoenix-of-gaza-xr.html">
-<div class="dispatch-date">23-27 Feb 2026</div>
-<div><h3>The Phoenix of Gaza XR @ MRU: Canadian Premiere</h3><p>The Canadian premiere welcomed 400+ visitors for a week of immersive storytelling, informed witnessing, multimodal learning, and public dialogue at Riddell Library.</p></div>
-<div class="dispatch-arrow"><svg class="ui-arrow-svg ui-arrow-ne" data-dir="ne" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16L16 4M8 4H16V12"/></svg></div>
-</a>
-<a class="dispatch reveal" href="flight-routes.html">
-<div class="dispatch-date">27 Nov 2025</div>
-<div><h3>Flight Routes: Policing and Subterfuge in the Mediterranean Migrant Corridor</h3><p>A public lecture by Chloe Howe Haralambous, Cotsen Postdoctoral Fellow at Princeton University, presenting ongoing research on Europe’s maritime border regime in the MRU Library Visualization Room.</p></div>
-<div class="dispatch-arrow"><svg class="ui-arrow-svg ui-arrow-ne" data-dir="ne" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16L16 4M8 4H16V12"/></svg></div>
-</a>
-<a class="dispatch reveal" href="contextualizing-palestine.html">
-<div class="dispatch-date">12 Nov 2025</div>
-<div><h3>Contextualizing Palestine</h3><p>A public panel bringing scholarship into dialogue with settler colonialism, Gaza, the West Bank, Palestinian–Indigenous solidarities, student encampments, and decolonial liberation.</p></div>
-<div class="dispatch-arrow"><svg class="ui-arrow-svg ui-arrow-ne" data-dir="ne" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16L16 4M8 4H16V12"/></svg></div>
-</a>
-<a class="dispatch reveal" href="para-site-manifesto.html">
-<div class="dispatch-date">2025</div>
-<div><h3>Para-site Manifesto</h3><p>Penelope Papailias and George Mantzios offer a ten-point manifesto for experimental humanities labs in <em>the non-standard</em>.</p></div>
-<div class="dispatch-arrow"><svg class="ui-arrow-svg ui-arrow-ne" data-dir="ne" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16L16 4M8 4H16V12"/></svg></div>
-</a>
-<a class="dispatch reveal" href="social-issues-film-series.html">
-<div class="dispatch-date">2025–26</div>
-<div><h3>Social Issues Film Series</h3><p>Six free screenings and discussions across the 2025–26 academic year, spanning documentary, drama, Québec cinema, political thriller, and stop-motion animation.</p></div>
-<div class="dispatch-arrow"><svg class="ui-arrow-svg ui-arrow-ne" data-dir="ne" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16L16 4M8 4H16V12"/></svg></div>
-</a>
-<a class="dispatch reveal" href="leviathans-maw.html">
-<div class="dispatch-date">2025</div>
-<div><h3>Leviathan’s Maw / Artistic Publication</h3><p>George Mantzios’s illustration appears in <em>Graphic Refuge: Visuality and Mobility in Refugee Comics</em> (Wilfrid Laurier UP). Conceived on Lesvos during the 2017 “Cultures, Migrations, Borders” program, the work reflects on the Mediterranean migration crisis and on graphic art as an ethnographic form.</p></div>
-<div class="dispatch-arrow"><svg class="ui-arrow-svg ui-arrow-ne" data-dir="ne" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16L16 4M8 4H16V12"/></svg></div>
-</a>
-<a class="dispatch reveal" href="aunties-anti.html">
-<div class="dispatch-date">7 Mar 2025</div>
-<div><h3>Aunties | Anti</h3><p>An exhibition by the Jellybean Collective and MRU student artists on kinship, chosen family, care, memory, and anti-colonial relation.</p></div>
-<div class="dispatch-arrow"><svg class="ui-arrow-svg ui-arrow-ne" data-dir="ne" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 16L16 4M8 4H16V12"/></svg></div>
-</a>
-<a class="dispatch reveal archive-jump" href="dispatches.html">
-<div class="dispatch-date">Archive</div>
-<div><h3>View all Dispatches</h3><p>Browse the complete archive of public lectures, panels, screenings, publications, and artistic research.</p></div>
-<div class="dispatch-arrow"><svg class="ui-arrow-svg ui-arrow-right" data-dir="right" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 10H16M11 5L16 10L11 15"/></svg></div>
-</a>
-</div>
-</div>
-</details>
-</section>
+<!-- ERPL_HOME_STREAMLINED_V1: Research and Dispatches preview panels intentionally removed. -->
 <section id="ethics">
 <div class="section-head">
-<div class="section-index">05 / Situated</div>
+<div class="section-index">03 / Situated</div>
 <div class="section-title"><h2>Land, relation, responsibility</h2></div>
 </div>
 <div class="ethics">
@@ -1780,22 +1581,6 @@ img,svg,video,iframe{max-width:100%}
     document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
   }
 </script>
-
-<script id="home-collapsible-anchor-support">
-(function(){
-  function openAnchoredSection(){
-    var id=(location.hash||"").slice(1);
-    if(id!=="projects" && id!=="dispatches") return;
-    var section=document.getElementById(id);
-    var details=section && section.querySelector("details.home-collapsible");
-    if(details) details.open=true;
-  }
-  openAnchoredSection();
-  window.addEventListener("hashchange",openAnchoredSection);
-})();
-</script>
-
-
 <script id="static-pdf-fallback">(function(){document.addEventListener("click",function(e){const a=e.target.closest("a");if(!a)return;const raw=a.getAttribute("href")||"";if(raw==="social-issues-film-series-fall-2025.pdf"||raw==="social-issues-film-series-winter-2026.pdf"){e.preventDefault();alert("This legacy film-series PDF is not embedded in this deployment build. The complete Film Series information remains available on this page.");}},true);})();</script>
 
 </body>
