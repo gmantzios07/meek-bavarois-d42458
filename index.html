@@ -1396,6 +1396,101 @@ img,svg,video,iframe{max-width:100%}
 <style id="erpl-remove-vertical-page-grid">
 /* Remove the faint quarter-column guide lines from the page canvas only. */
 .shell,.site-shell{background:var(--paper) !important;}
+
+/* ERPL_HOME_EVENT_ALERTS_CSS_START */
+.home-event-alerts{
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);
+  border-top:var(--rule);
+  border-bottom:var(--rule);
+  background:var(--yellow);
+}
+.home-event-alerts-copy{
+  padding:clamp(26px,3.2vw,46px) var(--pad);
+  border-right:var(--rule);
+}
+.home-event-alerts-kicker{
+  font:700 .63rem var(--mono);
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  margin-bottom:18px;
+}
+.home-event-alerts h2{
+  margin:0 0 18px;
+  font:900 clamp(2.35rem,4.6vw,4.8rem)/.84 var(--display);
+  letter-spacing:-.058em;
+  text-transform:uppercase;
+  max-width:10ch;
+}
+.home-event-alerts-copy p{
+  margin:0;
+  max-width:58ch;
+  font-size:1rem;
+}
+.home-event-alerts-form-wrap{
+  padding:clamp(26px,3.2vw,46px) var(--pad);
+  display:flex;
+  align-items:center;
+  background:var(--paper);
+}
+.home-event-alert-form{width:100%}
+.home-event-alert-fields{
+  display:grid;
+  grid-template-columns:1fr auto;
+  border:var(--rule);
+  background:var(--white);
+}
+.home-event-alert-fields label{
+  position:absolute;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+}
+.home-event-alert-fields input[type="email"]{
+  min-width:0;
+  border:0;
+  background:transparent;
+  padding:16px 15px;
+  color:var(--ink);
+  font:500 1rem var(--sans);
+  outline:none;
+}
+.home-event-alert-fields input[type="email"]::placeholder{color:#68685f}
+.home-event-alert-fields input[type="email"]:focus{box-shadow:inset 0 0 0 3px var(--blue)}
+.home-event-alert-fields button{
+  border:0;
+  border-left:var(--rule);
+  background:var(--ink);
+  color:var(--paper);
+  padding:15px 19px;
+  cursor:pointer;
+  font:800 .67rem var(--mono);
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  white-space:nowrap;
+}
+.home-event-alert-fields button:hover,
+.home-event-alert-fields button:focus-visible{
+  background:var(--red);
+  color:var(--white);
+}
+.home-event-alert-consent{
+  margin:12px 0 0;
+  font:.6rem/1.48 var(--mono);
+  letter-spacing:.025em;
+  max-width:62ch;
+}
+@media(max-width:860px){
+  .home-event-alerts{grid-template-columns:1fr}
+  .home-event-alerts-copy{border-right:0;border-bottom:var(--rule)}
+}
+@media(max-width:560px){
+  .home-event-alert-fields{grid-template-columns:1fr}
+  .home-event-alert-fields button{border-left:0;border-top:var(--rule)}
+}
+/* ERPL_HOME_EVENT_ALERTS_CSS_END */
 </style>
 </head>
 <body>
@@ -1548,6 +1643,31 @@ img,svg,video,iframe{max-width:100%}
 </div>
 </section>
 </main>
+
+<!-- ERPL_HOME_EVENT_ALERTS_START -->
+<section class="home-event-alerts" id="home-event-alerts" aria-labelledby="home-event-alerts-title">
+  <div class="home-event-alerts-copy">
+    <div class="home-event-alerts-kicker">ERPL / Event alerts</div>
+    <h2 id="home-event-alerts-title">New events, directly to your inbox.</h2>
+    <p>Subscribe for occasional announcements about talks, screenings, workshops, performances, and public events posted by the Ethnographic Research &amp; Practice Lab.</p>
+  </div>
+  <div class="home-event-alerts-form-wrap">
+    <form
+      class="home-event-alert-form"
+      action="https://buttondown.com/api/emails/embed-subscribe/erplmru"
+      method="post"
+    >
+      <div class="home-event-alert-fields">
+        <label for="home-erpl-alert-email">Email address</label>
+        <input id="home-erpl-alert-email" type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+        <input type="hidden" value="1" name="embed">
+        <button type="submit">Notify me</button>
+      </div>
+      <p class="home-event-alert-consent">By subscribing, you agree to receive occasional event announcements from the Ethnographic Research &amp; Practice Lab at Mount Royal University. Buttondown will ask you to confirm your email address. You can unsubscribe at any time.</p>
+    </form>
+  </div>
+</section>
+<!-- ERPL_HOME_EVENT_ALERTS_END -->
 <footer>
 <div>Ethnographic Research &amp; Practice Lab · Mount Royal University</div>
 <div>Calgary / Treaty 7 Territory</div>
