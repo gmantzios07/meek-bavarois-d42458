@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>ERPL Event Alerts</title>
+    <link>https://ethnographylabmru.ca/upcoming-events.html</link>
+    <description>New events posted by the Ethnographic Research &amp; Practice Lab at Mount Royal University.</description>
+    <language>en-ca</language>
+    <lastBuildDate>Fri, 04 Sep 2026 04:58:45 +0000</lastBuildDate>
+    <atom:link href="https://ethnographylabmru.ca/events.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>
