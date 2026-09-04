@@ -1,0 +1,81 @@
+name: ERPL Event Alert Drafts
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "event-alerts-events.json"
+      - "scripts/create_buttondown_event_drafts.py"
+      - ".github/workflows/erpl-buttondown-drafts.yml"
+
+  workflow_dispatch:
+    inputs:
+      connection_test:
+        description: "Create a harmless Buttondown connection-test draft"
+        required: true
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: erpl-buttondown-event-alerts
+  cancel-in-progress: false
+
+jobs:
+  create-buttondown-drafts:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out ERPL website
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Verify Buttondown secret exists
+        shell: bash
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+        run: |
+          if [ -z "$BUTTONDOWN_API_KEY" ]; then
+            echo "::error::GitHub secret BUTTONDOWN_API_KEY is missing."
+            exit 1
+          fi
+
+      - name: Run connection test
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          BUTTONDOWN_NEWSLETTER_ID: ${{ secrets.BUTTONDOWN_NEWSLETTER_ID }}
+        run: |
+          python3 scripts/create_buttondown_event_drafts.py --connection-test
+
+      - name: Prepare before/after event ledgers
+        if: github.event_name == 'push'
+        shell: bash
+        run: |
+          if git rev-parse HEAD^ >/dev/null 2>&1; then
+            git show HEAD^:event-alerts-events.json > /tmp/events-before.json 2>/dev/null || echo '[]' > /tmp/events-before.json
+          else
+            echo '[]' > /tmp/events-before.json
+          fi
+
+          cp event-alerts-events.json /tmp/events-after.json
+
+          echo "Previous ledger:"
+          cat /tmp/events-before.json
+          echo
+          echo "Current ledger:"
+          cat /tmp/events-after.json
+
+      - name: Create Buttondown draft for each newly added event
+        if: github.event_name == 'push'
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          BUTTONDOWN_NEWSLETTER_ID: ${{ secrets.BUTTONDOWN_NEWSLETTER_ID }}
+        run: |
+          python3 scripts/create_buttondown_event_drafts.py \
+            --before /tmp/events-before.json \
+            --after /tmp/events-after.json
