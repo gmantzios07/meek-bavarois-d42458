@@ -697,6 +697,8 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
 .ue-gallery-art.poster img { object-fit: contain; padding: 18px; }
 .ue-gallery-art.poster.resisting { background: #3e3a34; }
 .ue-gallery-art.poster.resisting img { padding: 14px; }
+.ue-gallery-art.poster.whirlwind { background: #d8e2ec; }
+.ue-gallery-art.poster.whirlwind img { padding: 14px; }
 .ue-gallery-art.sonny img { object-position: center 24%; }
 .ue-gallery-art .tag {
   position: absolute;
@@ -797,126 +799,8 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
   .ue-gallery-card,
   .ue-gallery-art img { transition: none; }
 }
-
-/* ERPL_EVENT_ALERTS_CSS_START */
-.ue-alerts{
-  display:grid;
-  grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);
-  border-bottom:var(--rule);
-  background:var(--yellow);
-}
-.ue-alerts-copy{
-  padding:clamp(26px,3.2vw,46px) var(--pad);
-  border-right:var(--rule);
-}
-.ue-alerts-kicker{
-  font:700 .63rem var(--mono);
-  letter-spacing:.13em;
-  text-transform:uppercase;
-  margin-bottom:18px;
-}
-.ue-alerts h2{
-  margin:0 0 18px;
-  font:900 clamp(2.35rem,4.6vw,4.8rem)/.84 var(--display);
-  letter-spacing:-.058em;
-  text-transform:uppercase;
-  max-width:10ch;
-}
-.ue-alerts-copy p{
-  margin:0;
-  max-width:58ch;
-  font-size:1rem;
-}
-.ue-alerts-form-wrap{
-  padding:clamp(26px,3.2vw,46px) var(--pad);
-  display:flex;
-  align-items:flex-start;
-  padding-top:clamp(40px,4.5vw,62px);
-  background:var(--paper);
-}
-.erpl-alert-form{width:100%}
-.erpl-alert-fields{
-  display:grid;
-  grid-template-columns:1fr auto;
-  border:var(--rule);
-  background:var(--white);
-}
-.erpl-alert-fields label{
-  position:absolute;
-  width:1px;
-  height:1px;
-  overflow:hidden;
-  clip:rect(0,0,0,0);
-  white-space:nowrap;
-}
-.erpl-alert-fields input[type="email"]{
-  min-width:0;
-  border:0;
-  background:transparent;
-  padding:16px 15px;
-  color:var(--ink);
-  font:500 1rem var(--sans);
-  outline:none;
-}
-.erpl-alert-fields input[type="email"]::placeholder{color:#68685f}
-.erpl-alert-fields input[type="email"]:focus{box-shadow:inset 0 0 0 3px var(--blue)}
-.erpl-alert-fields button{
-  border:0;
-  border-left:var(--rule);
-  background:var(--ink);
-  color:var(--paper);
-  padding:15px 19px;
-  cursor:pointer;
-  font:800 .67rem var(--mono);
-  letter-spacing:.1em;
-  text-transform:uppercase;
-  white-space:nowrap;
-}
-.erpl-alert-fields button:hover,.erpl-alert-fields button:focus-visible{
-  background:var(--red);
-  color:var(--white);
-}
-.erpl-alert-consent{
-  margin:12px 0 0;
-  font:.6rem/1.48 var(--mono);
-  letter-spacing:.025em;
-  max-width:62ch;
-}
-@media(max-width:860px){
-  .ue-alerts{grid-template-columns:1fr}
-  .ue-alerts-copy{border-right:0;border-bottom:var(--rule)}
-}
-@media(max-width:560px){
-  .erpl-alert-fields{grid-template-columns:1fr}
-  .erpl-alert-fields button{border-left:0;border-top:var(--rule)}
-}
-/* ERPL_EVENT_ALERTS_CSS_END */
-
-/* ERPL_EVENT_ALERTS_TOP_LINK_CSS_START */
-.ue-alerts-toplink{
-  border-bottom:var(--rule);
-  padding:12px var(--pad);
-  background:var(--paper);
-  display:flex;
-  justify-content:flex-end;
-}
-.ue-alerts-toplink a{
-  color:var(--ink);
-  font:800 .62rem var(--mono);
-  letter-spacing:.08em;
-  text-transform:uppercase;
-  text-decoration:none;
-  border-bottom:2px solid var(--red);
-  padding-bottom:3px;
-}
-.ue-alerts-toplink a:hover,
-.ue-alerts-toplink a:focus-visible{
-  color:var(--red);
-}
-/* ERPL_EVENT_ALERTS_TOP_LINK_CSS_END */
 </style>
 
-<link rel="alternate" type="application/rss+xml" title="ERPL Event Alerts" href="https://ethnographylabmru.ca/events.xml">
 </head>
 <body>
 <header class="topbar">
@@ -938,20 +822,12 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
 <main class="ue-page">
   <div class="ue-caveat"><strong>Community noticeboard</strong><span>ERPL uses this page to promote events by friends, collaborators, and allied communities. Unless explicitly stated otherwise, listings are not organized by ERPL.</span></div>
 
-  <!-- ERPL_EVENT_ALERTS_TOP_LINK_START -->
-  <div class="ue-alerts-toplink">
-    <a href="#event-alerts">Get notified about new events →</a>
-  </div>
-  <!-- ERPL_EVENT_ALERTS_TOP_LINK_END -->
-
-  
-
   <section class="ue-hero ue-gallery-hero" aria-labelledby="upcoming-title">
     <span class="ue-kicker">ERPL / Community noticeboard</span>
     <h1 id="upcoming-title"><span>Upcoming</span><span class="outline">Events</span></h1>
     <div class="ue-gallery-hero-meta">
       <p class="ue-gallery-hero-deck">A chronological guide to the talks, screenings, performances, and conversations gathering around the Lab.</p>
-      <div class="ue-hero-foot"><span>Fall 2026</span><span>04 events</span></div>
+      <div class="ue-hero-foot"><span>Fall 2026</span><span>05 events</span></div>
     </div>
   </section>
 
@@ -959,10 +835,12 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
     <div class="ue-ticker">
       <span>21 SEP / Maya political ontology</span><b>◆</b>
       <span>22 SEP / #skoden screening + panel</span><b>◆</b>
+      <span>06 OCT / Caught in the Whirlwind</span><b>◆</b>
       <span>08 OCT / Resisting Fascism</span><b>◆</b>
       <span>09 NOV / Sonny-Ray Day Rider</span><b>◆</b>
       <span>21 SEP / Maya political ontology</span><b>◆</b>
       <span>22 SEP / #skoden screening + panel</span><b>◆</b>
+      <span>06 OCT / Caught in the Whirlwind</span><b>◆</b>
       <span>08 OCT / Resisting Fascism</span><b>◆</b>
       <span>09 NOV / Sonny-Ray Day Rider</span><b>◆</b>
     </div>
@@ -1007,11 +885,30 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
       </div>
     </a>
 
+    <a class="ue-gallery-card" href="upcoming-event-caught-in-the-whirlwind.html" aria-label="View Caught in the Whirlwind public talk">
+      <div class="ue-gallery-date">
+        <span class="month">Oct / Tue</span>
+        <span class="day">06</span>
+        <span class="index">03 / 2026</span>
+      </div>
+      <div class="ue-gallery-copy">
+        <p class="eyebrow">Public talk / Colloquium Lecture Series</p>
+        <h3>Caught in the Whirlwind</h3>
+        <p class="summary">César J. Agudelo centres the people affected by immigration law and politics in a timely public talk ahead of Alberta’s October referendum.</p>
+        <p class="meta">11:30 a.m.–12:30 p.m. · EA2030</p>
+        <span class="open">View event →</span>
+      </div>
+      <div class="ue-gallery-art poster whirlwind">
+        <img src="assets/caught-in-the-whirlwind.png" alt="Poster for Caught in the Whirlwind, a public talk by César J. Agudelo on October 6, 2026">
+        <span class="tag">Law / Politics</span>
+      </div>
+    </a>
+
     <a class="ue-gallery-card" href="upcoming-event-resisting-fascism.html" aria-label="View Resisting Fascism keynote and panel">
       <div class="ue-gallery-date">
         <span class="month">Oct / Thu</span>
         <span class="day">08</span>
-        <span class="index">03 / 2026</span>
+        <span class="index">04 / 2026</span>
       </div>
       <div class="ue-gallery-copy">
         <p class="eyebrow">Keynote + panel / Registration open</p>
@@ -1030,7 +927,7 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
       <div class="ue-gallery-date">
         <span class="month">Nov / Mon</span>
         <span class="day">09</span>
-        <span class="index">04 / 2026</span>
+        <span class="index">05 / 2026</span>
       </div>
       <div class="ue-gallery-copy">
         <p class="eyebrow">Conversation + live music / Free admission</p>
@@ -1047,30 +944,6 @@ a{color:inherit}img{display:block;max-width:100%}button{font:inherit}
   </section>
 
   <footer class="ue-footer"><span>Ethnographic Research &amp; Practice Lab · Mount Royal University</span><a href="index.html#contact">Contact ERPL</a></footer>
-
-
-  <!-- ERPL_EVENT_ALERTS_START -->
-    <section class="ue-alerts" id="event-alerts" aria-labelledby="event-alerts-title">
-      <div class="ue-alerts-copy">
-        <div class="ue-alerts-kicker">ERPL / Event alerts</div>
-        <h2 id="event-alerts-title">New events, directly to your inbox.</h2>
-        <p>Subscribe for occasional announcements about talks, screenings, workshops, performances, and public events posted by the Ethnographic Research &amp; Practice Lab.</p>
-      </div>
-      <div class="ue-alerts-form-wrap">
-        <form class="erpl-alert-form"
-          action="https://buttondown.com/api/emails/embed-subscribe/erplmru"
-          method="post">
-          <div class="erpl-alert-fields">
-            <label for="erpl-alert-email">Email address</label>
-            <input id="erpl-alert-email" type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
-            <input type="hidden" value="1" name="embed">
-            <button type="submit">Notify me</button>
-          </div>
-          <p class="erpl-alert-consent">By subscribing, you agree to receive occasional event announcements from the Ethnographic Research &amp; Practice Lab at Mount Royal University. Buttondown will ask you to confirm your email address. You can unsubscribe at any time.</p>
-        </form>
-      </div>
-    </section>
-    <!-- ERPL_EVENT_ALERTS_END -->
 </main>
 
 <script>
