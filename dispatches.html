@@ -1306,6 +1306,15 @@ img,svg,video,iframe{max-width:100%}
 /* ERPL_EVENT_ALERTS_CSS_END */
 </style>
 <link rel="alternate" type="application/rss+xml" title="ERPL Event Alerts" href="https://ethnographylabmru.ca/events.xml">
+<!-- ERPL AUTO EVENT ARCHIVE STYLE START -->
+<style id="erpl-auto-event-archive-style">
+.dispatch-card.auto-event .card-art{background:var(--paper2);min-height:180px;position:relative;overflow:hidden}
+.dispatch-card.auto-event .card-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.78) contrast(1.05);transform:scale(1.01)}
+.dispatch-card.auto-event .card-art:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 45%,rgba(237,189,42,.72) 45% 57%,transparent 57%);mix-blend-mode:multiply;pointer-events:none}
+.dispatch-card.auto-event .auto-event-stamp{position:absolute;right:16px;bottom:16px;z-index:2;background:var(--paper);border:var(--line);padding:7px 9px;font:700 .61rem/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+.dispatch-card.auto-event .auto-event-mark{position:absolute;inset:0;display:grid;place-items:center;font:900 clamp(3rem,7vw,7rem)/1 var(--display);letter-spacing:-.06em;color:var(--blue)}
+</style>
+<!-- ERPL AUTO EVENT ARCHIVE STYLE END -->
 </head>
 <body>
 <div class="shell">
@@ -1343,6 +1352,28 @@ img,svg,video,iframe{max-width:100%}
 <div class="marquee"><div class="marquee-track">LECTURES / PANELS / FILM / PUBLICATION / EXPERIMENT / ARTISTIC RESEARCH / PUBLICS / LECTURES / PANELS / FILM / PUBLICATION / EXPERIMENT / ARTISTIC RESEARCH /</div></div>
 
 <section class="dispatch-grid" aria-label="Dispatch archive">
+<!-- ERPL AUTO EVENT DISPATCHES START -->
+<a class="dispatch-card auto-event" href="dispatch-event-skoden.html" data-erpl-event-id="upcoming-event-skoden">
+    <div class="card-num">10</div>
+    <div class="card-copy">
+      <div class="eyebrow">Documentary screening + panel / September 22, 2026</div>
+      <h2>#skoden — Reclaiming a Meme, Reclaiming a Life</h2>
+      <p>A screening of Damien Eagle Bear’s documentary followed by a community-centred conversation about digital culture, memory, documentary ethics, and reparative storytelling.</p>
+      <div class="open">Open event Dispatch <svg class="ui-arrow-svg ui-arrow-right" data-dir="right" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 10H16M11 5L16 10L11 15"/></svg></div>
+    </div>
+    <div class="card-art" aria-hidden="true"><img src="assets/skoden-poster.webp" alt="" loading="lazy"><span class="auto-event-stamp">Event archive</span></div>
+  </a>
+<a class="dispatch-card auto-event" href="dispatch-event-maya-political-ontology.html" data-erpl-event-id="upcoming-event-maya-political-ontology">
+    <div class="card-num">09</div>
+    <div class="card-copy">
+      <div class="eyebrow">Presentation / Journey to Indigenization: Truth, Reconciliation &amp; Decolonization / September 21, 2026</div>
+      <h2>A Journey into Indigenous Maya Political Ontology and Epistemology</h2>
+      <p>Dr. Maxime Lamoureux-St-Hilaire traces the relationships that transformed the Maya ruler Chak Ak’ Paat Kuy into a divine king—and asks how shifting between ontologies can clarify ancient political worlds.</p>
+      <div class="open">Open event Dispatch <svg class="ui-arrow-svg ui-arrow-right" data-dir="right" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 10H16M11 5L16 10L11 15"/></svg></div>
+    </div>
+    <div class="card-art" aria-hidden="true"><img src="assets/maya-glyphs.webp" alt="" loading="lazy"><span class="auto-event-stamp">Event archive</span></div>
+  </a>
+<!-- ERPL AUTO EVENT DISPATCHES END -->
 <a class="dispatch-card newblood" href="new-blood.html">
     <div class="card-num">08</div>
     <div class="card-copy">

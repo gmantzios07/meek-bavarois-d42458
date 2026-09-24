@@ -1,0 +1,50 @@
+name: ERPL event lifecycle
+
+on:
+  schedule:
+    # Runs daily. The Python script evaluates dates in America/Edmonton,
+    # so daylight-saving changes do not affect event status.
+    - cron: "17 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: erpl-event-lifecycle
+  cancel-in-progress: false
+
+jobs:
+  update-event-archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out site
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update Upcoming Events and Dispatches
+        run: python3 scripts/erpl_event_lifecycle.py --root .
+
+      - name: Commit lifecycle changes
+        shell: bash
+        run: |
+          if git diff --quiet && git diff --cached --quiet; then
+            echo "No event lifecycle changes to commit."
+            exit 0
+          fi
+          git config user.name "ERPL Event Archive"
+          git config user.email "actions@users.noreply.github.com"
+          git add upcoming-events.html dispatches.html index.html data/ scripts/
+          find . -maxdepth 1 \( -name 'dispatch-event-*.html' -o -name 'upcoming-event-*.html' \) -print0 | xargs -0 -r git add --
+          if git diff --cached --quiet; then
+            echo "No tracked lifecycle changes to commit."
+            exit 0
+          fi
+          git commit -m "Archive past ERPL events [skip event-alert]"
+          git push
