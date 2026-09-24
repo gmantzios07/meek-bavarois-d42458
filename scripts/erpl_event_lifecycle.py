@@ -505,14 +505,12 @@ DETAIL_CSS = r'''
 .auto-detail-meta strong{display:block;margin-top:5px;font:800 .9rem/1.3 var(--sans);text-transform:none;letter-spacing:0}
 .auto-detail-art{position:relative;overflow:hidden;border-left:var(--line);background:var(--blue);min-height:660px}
 .auto-detail-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.88) contrast(1.03)}
-.auto-detail-art:after{content:"ARCHIVE";position:absolute;left:-2%;bottom:2%;font:900 clamp(5rem,12vw,13rem)/.7 var(--display);letter-spacing:-.08em;color:var(--yellow);mix-blend-mode:screen;transform:rotate(-7deg)}
 .auto-marquee{overflow:hidden;background:var(--ink);color:var(--paper);border-bottom:var(--line);padding:10px var(--pad);font:750 .67rem/1 var(--mono);text-transform:uppercase;letter-spacing:.14em}
 .auto-context{display:grid;grid-template-columns:minmax(220px,.34fr) minmax(0,.66fr);border-bottom:var(--line)}
 .auto-context-aside{padding:38px var(--pad);border-right:var(--line);background:var(--paper2)}
 .auto-context-aside h2{margin:0;font:900 clamp(2.4rem,5vw,5.5rem)/.82 var(--display);letter-spacing:-.055em;text-transform:uppercase}
 .auto-context-body{padding:clamp(42px,6vw,80px) var(--pad)}
 .auto-context-body p{max-width:72ch;font-size:1.03rem;line-height:1.65;margin:0 0 22px}
-.auto-context-body .archive-note{padding:22px;border:var(--line);background:var(--yellow);margin-bottom:32px;max-width:72ch}
 .auto-record{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:var(--line)}
 .auto-record>div{padding:25px var(--pad);border-right:var(--line);font:700 .64rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
 .auto-record>div:last-child{border-right:0}.auto-record strong{display:block;margin-top:7px;font:800 .95rem/1.35 var(--sans);text-transform:none;letter-spacing:0}
@@ -579,7 +577,6 @@ def generate_dispatch_page(root: Path, e: dict, dispatches_html: str) -> str:
 <section class="auto-context">
   <aside class="auto-context-aside"><div class="page-kicker">From notice to archive</div><h2>Event record</h2></aside>
   <div class="auto-context-body">
-    <div class="archive-note"><strong>Archival note.</strong> This Dispatch preserves how the event was publicly announced. It does not, by itself, document attendance, reception, or outcomes. Those materials can be added later as the record grows.</div>
     {context_html}
   </div>
 </section>
