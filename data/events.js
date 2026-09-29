@@ -89,6 +89,28 @@ window.ERPL_EVENTS = [
     "originalUrl": "upcoming-event-resisting-fascism.html"
   },
   {
+    "id": "upcoming-event-what-is-your-peace",
+    "title": "¿Cuál es tu paz? / What Is Your Peace?",
+    "name": "¿Cuál es tu paz? / What Is Your Peace?",
+    "date": "2026-10-19",
+    "start": "2026-10-19",
+    "startDate": "2026-10-19",
+    "end": "2026-10-19",
+    "endDate": "2026-10-19",
+    "time": "10:00 a.m.–2:00 p.m. · Room B341 · Mount Royal University",
+    "venue": "10:00 a.m.–2:00 p.m. · Room B341 · Mount Royal University",
+    "location": "10:00 a.m.–2:00 p.m. · Room B341 · Mount Royal University",
+    "type": "Interactive workshop / Storytelling + healing",
+    "category": "Interactive workshop / Storytelling + healing",
+    "summary": "A community workshop connecting Indigenous and Colombian experiences through storytelling, healing justice, reciprocity, and relational learning. ERPL co-lead Gloria Pérez-Rivera is among the organizers and participants.",
+    "tag": "Workshop / Storytelling",
+    "relationship": "Community event / shared by ERPL",
+    "status": "upcoming",
+    "href": "upcoming-event-what-is-your-peace.html",
+    "url": "upcoming-event-what-is-your-peace.html",
+    "originalUrl": "upcoming-event-what-is-your-peace.html"
+  },
+  {
     "id": "upcoming-event-sonny-ray-day-rider",
     "title": "Journey to the Indigenous Avant-Garde",
     "name": "Journey to the Indigenous Avant-Garde",
