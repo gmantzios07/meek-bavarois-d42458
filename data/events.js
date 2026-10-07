@@ -61,9 +61,9 @@ window.ERPL_EVENTS = [
     "summary": "César J. Agudelo centres the people affected by immigration law and politics in a timely public talk ahead of Alberta’s October referendum.",
     "tag": "Law / Politics",
     "relationship": "Community event / shared by ERPL",
-    "status": "upcoming",
-    "href": "upcoming-event-caught-in-the-whirlwind.html",
-    "url": "upcoming-event-caught-in-the-whirlwind.html",
+    "status": "archived",
+    "href": "dispatch-event-caught-in-the-whirlwind.html",
+    "url": "dispatch-event-caught-in-the-whirlwind.html",
     "originalUrl": "upcoming-event-caught-in-the-whirlwind.html"
   },
   {

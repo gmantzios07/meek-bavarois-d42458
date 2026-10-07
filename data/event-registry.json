@@ -78,7 +78,9 @@
       "month_label": "Oct / Tue",
       "day_label": "06",
       "source_card_html": "<a class=\"ue-gallery-card\" href=\"upcoming-event-caught-in-the-whirlwind.html\" aria-label=\"View Caught in the Whirlwind public talk\">\n      <div class=\"ue-gallery-date\">\n        <span class=\"month\">Oct / Tue</span>\n        <span class=\"day\">06</span>\n        <span class=\"index\">03 / 2026</span>\n      </div>\n      <div class=\"ue-gallery-copy\">\n        <p class=\"eyebrow\">Public talk / Colloquium Lecture Series</p>\n        <h3>Caught in the Whirlwind</h3>\n        <p class=\"summary\">César J. Agudelo centres the people affected by immigration law and politics in a timely public talk ahead of Alberta’s October referendum.</p>\n        <p class=\"meta\">11:30 a.m.–12:30 p.m. · EA2030</p>\n        <span class=\"open\">View event →</span>\n      </div>\n      <div class=\"ue-gallery-art poster whirlwind\">\n        <img src=\"assets/caught-in-the-whirlwind.png\" alt=\"Poster for Caught in the Whirlwind, a public talk by César J. Agudelo on October 6, 2026\">\n        <span class=\"tag\">Law / Politics</span>\n      </div>\n    </a>",
-      "created_at": "2026-09-24T03:38:29+00:00"
+      "created_at": "2026-09-24T03:38:29+00:00",
+      "dispatch_number": 11,
+      "archived_at": "2026-10-07T17:26:52+00:00"
     },
     {
       "id": "upcoming-event-resisting-fascism",
