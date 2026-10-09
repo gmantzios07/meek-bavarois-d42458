@@ -105,7 +105,9 @@
       "month_label": "Oct / Thu",
       "day_label": "08",
       "source_card_html": "<a class=\"ue-gallery-card\" href=\"upcoming-event-resisting-fascism.html\" aria-label=\"View Resisting Fascism keynote and panel\">\n      <div class=\"ue-gallery-date\">\n        <span class=\"month\">Oct / Thu</span>\n        <span class=\"day\">08</span>\n        <span class=\"index\">04 / 2026</span>\n      </div>\n      <div class=\"ue-gallery-copy\">\n        <p class=\"eyebrow\">Keynote + panel / Registration open</p>\n        <h3>Resisting Fascism</h3>\n        <p class=\"summary\">A two-part public programme featuring a keynote by Rinaldo Walcott and an afternoon panel with Jeremy Appel, Eva Jewell, Kayla Preston, and Marcello Di Cintio.</p>\n        <p class=\"meta\">Keynote 11:30 a.m. · Panel 2:00 p.m. · Ideas Lounge (EL1270)</p>\n        <span class=\"open\">View event →</span>\n      </div>\n      <div class=\"ue-gallery-art poster resisting\">\n        <img src=\"assets/resisting-fascism-poster.webp\" alt=\"Poster for the Resisting Fascism keynote and panel on October 8, 2026\">\n        <span class=\"tag\">Keynote / Panel</span>\n      </div>\n    </a>",
-      "created_at": "2026-09-24T03:38:29+00:00"
+      "created_at": "2026-09-24T03:38:29+00:00",
+      "dispatch_number": 12,
+      "archived_at": "2026-10-09T17:01:22+00:00"
     },
     {
       "id": "upcoming-event-what-is-your-peace",

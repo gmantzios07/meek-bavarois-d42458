@@ -83,9 +83,9 @@ window.ERPL_EVENTS = [
     "summary": "A two-part public programme featuring a keynote by Rinaldo Walcott and an afternoon panel with Jeremy Appel, Eva Jewell, Kayla Preston, and Marcello Di Cintio.",
     "tag": "Keynote / Panel",
     "relationship": "Community event / shared by ERPL",
-    "status": "upcoming",
-    "href": "upcoming-event-resisting-fascism.html",
-    "url": "upcoming-event-resisting-fascism.html",
+    "status": "archived",
+    "href": "dispatch-event-resisting-fascism.html",
+    "url": "dispatch-event-resisting-fascism.html",
     "originalUrl": "upcoming-event-resisting-fascism.html"
   },
   {
