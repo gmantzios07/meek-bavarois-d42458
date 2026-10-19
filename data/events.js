@@ -106,9 +106,31 @@ window.ERPL_EVENTS = [
     "tag": "Workshop / Storytelling",
     "relationship": "Community event / shared by ERPL",
     "status": "upcoming",
-    "href": "upcoming-event-what-is-your-peace.html",
-    "url": "upcoming-event-what-is-your-peace.html",
-    "originalUrl": "upcoming-event-what-is-your-peace.html"
+    "href": "/upcoming-event-what-is-your-peace",
+    "url": "/upcoming-event-what-is-your-peace",
+    "originalUrl": "/upcoming-event-what-is-your-peace"
+  },
+  {
+    "id": "upcoming-event-silvicola",
+    "title": "Old Growth, Deep Cuts: Silvicola",
+    "name": "Old Growth, Deep Cuts: Silvicola",
+    "date": "2026-11-09",
+    "start": "2026-11-09",
+    "startDate": "2026-11-09",
+    "end": "2026-11-09",
+    "endDate": "2026-11-09",
+    "time": "8:30 a.m. · Jenkins Theatre · Mount Royal University",
+    "venue": "8:30 a.m. · Jenkins Theatre · Mount Royal University",
+    "location": "8:30 a.m. · Jenkins Theatre · Mount Royal University",
+    "type": "Documentary screening + director Q&A",
+    "category": "Documentary screening + director Q&A",
+    "summary": "An award-winning journey through British Columbia’s forests and the lives shaped by modern forestry, followed by a Q&A with director Jean-Philippe Marquis.",
+    "tag": "Film / Conversation",
+    "relationship": "Community event / shared by ERPL",
+    "status": "upcoming",
+    "href": "/upcoming-event-silvicola",
+    "url": "/upcoming-event-silvicola",
+    "originalUrl": "/upcoming-event-silvicola"
   },
   {
     "id": "upcoming-event-sonny-ray-day-rider",
@@ -128,9 +150,9 @@ window.ERPL_EVENTS = [
     "tag": "Music / Talk",
     "relationship": "Community event / shared by ERPL",
     "status": "upcoming",
-    "href": "upcoming-event-sonny-ray-day-rider.html",
-    "url": "upcoming-event-sonny-ray-day-rider.html",
-    "originalUrl": "upcoming-event-sonny-ray-day-rider.html"
+    "href": "/upcoming-event-sonny-ray-day-rider",
+    "url": "/upcoming-event-sonny-ray-day-rider",
+    "originalUrl": "/upcoming-event-sonny-ray-day-rider"
   }
 ];
 window.ERPL_EVENT_DATA = window.ERPL_EVENTS;
