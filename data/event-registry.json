@@ -111,7 +111,7 @@
     },
     {
       "id": "upcoming-event-what-is-your-peace",
-      "original_url": "upcoming-event-what-is-your-peace.html",
+      "original_url": "/upcoming-event-what-is-your-peace",
       "archive_enabled": true,
       "event_date": "2026-10-19",
       "end_date": "2026-10-19",
@@ -131,12 +131,37 @@
       "ticker": "",
       "month_label": "Oct / Mon",
       "day_label": "19",
-      "source_card_html": "<a class=\"ue-gallery-card\" href=\"upcoming-event-what-is-your-peace.html\" aria-label=\"View ¿Cuál es tu paz? / What Is Your Peace? workshop\">\n      <div class=\"ue-gallery-date\">\n        <span class=\"month\">Oct / Mon</span>\n        <span class=\"day\">19</span>\n        <span class=\"index\">03 / 2026</span>\n      </div>\n      <div class=\"ue-gallery-copy\">\n        <p class=\"eyebrow\">Interactive workshop / Storytelling + healing</p>\n        <h3>¿Cuál es tu paz? / What Is Your Peace?</h3>\n        <p class=\"summary\">A community workshop connecting Indigenous and Colombian experiences through storytelling, healing justice, reciprocity, and relational learning. ERPL co-lead Gloria Pérez-Rivera is among the organizers and participants.</p>\n        <p class=\"meta\">10:00 a.m.–2:00 p.m. · Room B341 · Mount Royal University</p>\n        <span class=\"open\">View event →</span>\n      </div>\n      <div class=\"ue-gallery-art poster peace\">\n        <img src=\"assets/events/what-is-your-peace.png\" alt=\"Poster for ¿Cuál es tu paz? / What Is Your Peace?, an interactive workshop at Mount Royal University on October 19, 2026\">\n        <span class=\"tag\">Workshop / Storytelling</span>\n      </div>\n    </a>",
+      "source_card_html": "<a aria-label='View ¿Cuál es tu paz? / What Is Your Peace? workshop' class='ue-gallery-card' href='/upcoming-event-what-is-your-peace'>\n      <div class=\"ue-gallery-date\">\n        <span class=\"month\">Oct / Mon</span>\n        <span class=\"day\">19</span>\n        <span class=\"index\">01 / 2026</span>\n      </div>\n      <div class=\"ue-gallery-copy\">\n        <p class=\"eyebrow\">Interactive workshop / Storytelling + healing</p>\n        <h3>¿Cuál es tu paz? / What Is Your Peace?</h3>\n        <p class=\"summary\">A community workshop connecting Indigenous and Colombian experiences through storytelling, healing justice, reciprocity, and relational learning. ERPL co-lead Gloria Pérez-Rivera is among the organizers and participants.</p>\n        <p class=\"meta\">10:00 a.m.–2:00 p.m. · Room B341 · Mount Royal University</p>\n        <span class=\"open\">View event →</span>\n      </div>\n      <div class=\"ue-gallery-art poster peace\">\n        <img src=\"assets/events/what-is-your-peace.png\" alt=\"Poster for ¿Cuál es tu paz? / What Is Your Peace?, an interactive workshop at Mount Royal University on October 19, 2026\">\n        <span class=\"tag\">Workshop / Storytelling</span>\n      </div>\n    </a>",
       "created_at": "2026-09-29T16:32:38+00:00"
     },
     {
+      "id": "upcoming-event-silvicola",
+      "original_url": "/upcoming-event-silvicola",
+      "archive_enabled": true,
+      "event_date": "2026-11-09",
+      "end_date": "2026-11-09",
+      "title_html": "Old Growth, Deep Cuts: <em>Silvicola</em>",
+      "title": "Old Growth, Deep Cuts: Silvicola",
+      "dispatch_title": "",
+      "summary_html": "An award-winning journey through British Columbia’s forests and the lives shaped by modern forestry, followed by a Q&amp;A with director Jean-Philippe Marquis.",
+      "summary": "An award-winning journey through British Columbia’s forests and the lives shaped by modern forestry, followed by a Q&A with director Jean-Philippe Marquis.",
+      "meta_html": "8:30 a.m. · Jenkins Theatre · Mount Royal University",
+      "meta": "8:30 a.m. · Jenkins Theatre · Mount Royal University",
+      "eyebrow_html": "Documentary screening + director Q&amp;A",
+      "eyebrow": "Documentary screening + director Q&A",
+      "image_src": "assets/events/silvicola-nov9-2026.png",
+      "image_alt": "Silvicola screening poster",
+      "tag": "Film / Conversation",
+      "relationship": "Community event / shared by ERPL",
+      "ticker": "",
+      "month_label": "Nov / Mon",
+      "day_label": "09",
+      "source_card_html": "<a aria-label=\"View Silvicola screening and director Q&amp;A\" class=\"ue-gallery-card\" href=\"/upcoming-event-silvicola\">\n      <div class=\"ue-gallery-date\"><span class=\"month\">Nov / Mon</span><span class=\"day\">09</span><span class=\"index\">02 / 2026</span></div>\n      <div class=\"ue-gallery-copy\"><p class=\"eyebrow\">Documentary screening + director Q&amp;A</p><h3>Old Growth, Deep Cuts: <em>Silvicola</em></h3><p class=\"summary\">An award-winning journey through British Columbia’s forests and the lives shaped by modern forestry, followed by a Q&amp;A with director Jean-Philippe Marquis.</p><p class=\"meta\">8:30 a.m. · Jenkins Theatre · Mount Royal University</p><span class=\"open\">View event →</span></div>\n      <div class=\"ue-gallery-art poster silvicola\"><img src=\"assets/events/silvicola-nov9-2026.png\" alt=\"Silvicola screening poster\" loading=\"lazy\"><span class=\"tag\">Film / Conversation</span></div>\n    </a>",
+      "created_at": "2026-10-19T16:59:56+00:00"
+    },
+    {
       "id": "upcoming-event-sonny-ray-day-rider",
-      "original_url": "upcoming-event-sonny-ray-day-rider.html",
+      "original_url": "/upcoming-event-sonny-ray-day-rider",
       "archive_enabled": true,
       "event_date": "2026-11-09",
       "end_date": "2026-11-09",
@@ -156,7 +181,7 @@
       "ticker": "",
       "month_label": "Nov / Mon",
       "day_label": "09",
-      "source_card_html": "<a class=\"ue-gallery-card\" href=\"upcoming-event-sonny-ray-day-rider.html\" aria-label=\"View Journey to the Indigenous Avant-Garde with Sonny-Ray Day Rider\">\n      <div class=\"ue-gallery-date\">\n        <span class=\"month\">Nov / Mon</span>\n        <span class=\"day\">09</span>\n        <span class=\"index\">05 / 2026</span>\n      </div>\n      <div class=\"ue-gallery-copy\">\n        <p class=\"eyebrow\">Conversation + live music / Free admission</p>\n        <h3>Journey to the Indigenous Avant-Garde</h3>\n        <p class=\"summary\">Composer Sonny-Ray Day Rider joins Jeremy Dutcher for a conversation and live musical illustrations exploring musical sovereignty and Indigenous avant-garde practice.</p>\n        <p class=\"meta\">Doors 2:00 p.m. · Bella Concert Hall</p>\n        <span class=\"open\">View event →</span>\n      </div>\n      <div class=\"ue-gallery-art sonny\">\n        <img src=\"assets/sonny-ray-day-rider.webp\" alt=\"Sonny-Ray Day Rider outdoors in the mountains\">\n        <span class=\"tag\">Music / Talk</span>\n      </div>\n    </a>",
+      "source_card_html": "<a aria-label='View Journey to the Indigenous Avant-Garde with Sonny-Ray Day Rider' class='ue-gallery-card' href='/upcoming-event-sonny-ray-day-rider'>\n      <div class=\"ue-gallery-date\">\n        <span class=\"month\">Nov / Mon</span>\n        <span class=\"day\">09</span>\n        <span class=\"index\">03 / 2026</span>\n      </div>\n      <div class=\"ue-gallery-copy\">\n        <p class=\"eyebrow\">Conversation + live music / Free admission</p>\n        <h3>Journey to the Indigenous Avant-Garde</h3>\n        <p class=\"summary\">Composer Sonny-Ray Day Rider joins Jeremy Dutcher for a conversation and live musical illustrations exploring musical sovereignty and Indigenous avant-garde practice.</p>\n        <p class=\"meta\">Doors 2:00 p.m. · Bella Concert Hall</p>\n        <span class=\"open\">View event →</span>\n      </div>\n      <div class=\"ue-gallery-art sonny\">\n        <img src=\"assets/sonny-ray-day-rider.webp\" alt=\"Sonny-Ray Day Rider outdoors in the mountains\">\n        <span class=\"tag\">Music / Talk</span>\n      </div>\n    </a>",
       "created_at": "2026-09-24T03:38:29+00:00"
     }
   ]
