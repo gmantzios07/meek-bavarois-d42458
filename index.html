@@ -1602,6 +1602,15 @@ img,svg,video,iframe{max-width:100%}
 /* ERPL_EVENT_ALERTS_CSS_END */
 </style>
 <link rel="alternate" type="application/rss+xml" title="ERPL Event Alerts" href="https://ethnographylabmru.ca/events.xml">
+
+<style id="erpl-hiring-banner-style">
+.erpl-hiring-banner{display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,24px);flex-wrap:wrap;padding:12px 22px;background:var(--yellow,#f3d545);color:var(--ink,#141414);border-bottom:2px solid var(--ink,#141414);font-family:inherit;text-decoration:none;line-height:1.4;transition:background .2s ease}
+.erpl-hiring-banner:hover,.erpl-hiring-banner:focus-visible{background:#f6e98a;color:var(--ink,#141414)}
+.erpl-hiring-banner strong{font-weight:900;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}
+.erpl-hiring-banner .erpl-hiring-description{font-size:.93rem}
+.erpl-hiring-banner .erpl-hiring-cta{font-weight:800;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+@media(max-width:600px){.erpl-hiring-banner{padding:11px 14px;gap:5px 12px;text-align:center}.erpl-hiring-banner .erpl-hiring-description{font-size:.85rem}}
+</style>
 </head>
 <body>
 <div class="site-shell">
@@ -1619,6 +1628,20 @@ img,svg,video,iframe{max-width:100%}
 </nav>
 </header>
 <main id="top">
+<!-- ERPL_HIRING_BANNER_START -->
+<a class="erpl-hiring-banner" href="dispatch-podcast-ra-hiring.html" aria-label="We're hiring: Undergraduate Research Assistant, Podcast Producer. Apply by October 26, 2026. View opportunity.">
+<strong>↗ We're hiring!</strong>
+<span class="erpl-hiring-description">Undergraduate Research Assistant · Podcast Producer <span aria-hidden="true">|</span> Apply by October 26</span>
+<span class="erpl-hiring-cta">View opportunity →</span>
+</a>
+<!-- ERPL_HIRING_BANNER_END -->
+<script id="erpl-hiring-banner-expiry">
+(function(){
+  var banner=document.querySelector('.erpl-hiring-banner');
+  if(banner && new Date() >= new Date('2026-10-27T00:00:00-06:00')) banner.remove();
+})();
+</script>
+
 <section aria-labelledby="hero-title" class="hero">
 <div class="hero-copy">
 <div>
