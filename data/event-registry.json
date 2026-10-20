@@ -132,7 +132,9 @@
       "month_label": "Oct / Mon",
       "day_label": "19",
       "source_card_html": "<a aria-label='View ¿Cuál es tu paz? / What Is Your Peace? workshop' class='ue-gallery-card' href='/upcoming-event-what-is-your-peace'>\n      <div class=\"ue-gallery-date\">\n        <span class=\"month\">Oct / Mon</span>\n        <span class=\"day\">19</span>\n        <span class=\"index\">01 / 2026</span>\n      </div>\n      <div class=\"ue-gallery-copy\">\n        <p class=\"eyebrow\">Interactive workshop / Storytelling + healing</p>\n        <h3>¿Cuál es tu paz? / What Is Your Peace?</h3>\n        <p class=\"summary\">A community workshop connecting Indigenous and Colombian experiences through storytelling, healing justice, reciprocity, and relational learning. ERPL co-lead Gloria Pérez-Rivera is among the organizers and participants.</p>\n        <p class=\"meta\">10:00 a.m.–2:00 p.m. · Room B341 · Mount Royal University</p>\n        <span class=\"open\">View event →</span>\n      </div>\n      <div class=\"ue-gallery-art poster peace\">\n        <img src=\"assets/events/what-is-your-peace.png\" alt=\"Poster for ¿Cuál es tu paz? / What Is Your Peace?, an interactive workshop at Mount Royal University on October 19, 2026\">\n        <span class=\"tag\">Workshop / Storytelling</span>\n      </div>\n    </a>",
-      "created_at": "2026-09-29T16:32:38+00:00"
+      "created_at": "2026-09-29T16:32:38+00:00",
+      "dispatch_number": 14,
+      "archived_at": "2026-10-20T15:09:13+00:00"
     },
     {
       "id": "upcoming-event-silvicola",

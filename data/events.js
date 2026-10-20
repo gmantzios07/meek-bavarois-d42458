@@ -105,9 +105,9 @@ window.ERPL_EVENTS = [
     "summary": "A community workshop connecting Indigenous and Colombian experiences through storytelling, healing justice, reciprocity, and relational learning. ERPL co-lead Gloria Pérez-Rivera is among the organizers and participants.",
     "tag": "Workshop / Storytelling",
     "relationship": "Community event / shared by ERPL",
-    "status": "upcoming",
-    "href": "/upcoming-event-what-is-your-peace",
-    "url": "/upcoming-event-what-is-your-peace",
+    "status": "archived",
+    "href": "dispatch-event-what-is-your-peace.html",
+    "url": "dispatch-event-what-is-your-peace.html",
     "originalUrl": "/upcoming-event-what-is-your-peace"
   },
   {
