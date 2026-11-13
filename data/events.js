@@ -105,9 +105,9 @@ window.ERPL_EVENTS = [
     "summary": "A community workshop connecting Indigenous and Colombian experiences through storytelling, healing justice, reciprocity, and relational learning. ERPL co-lead Gloria Pérez-Rivera is among the organizers and participants.",
     "tag": "Workshop / Storytelling",
     "relationship": "Community event / shared by ERPL",
-    "status": "upcoming",
-    "href": "/upcoming-event-what-is-your-peace",
-    "url": "/upcoming-event-what-is-your-peace",
+    "status": "archived",
+    "href": "dispatch-event-what-is-your-peace.html",
+    "url": "dispatch-event-what-is-your-peace.html",
     "originalUrl": "/upcoming-event-what-is-your-peace"
   },
   {
@@ -127,9 +127,9 @@ window.ERPL_EVENTS = [
     "summary": "An award-winning journey through British Columbia’s forests and the lives shaped by modern forestry, followed by a Q&A with director Jean-Philippe Marquis.",
     "tag": "Film / Conversation",
     "relationship": "Community event / shared by ERPL",
-    "status": "upcoming",
-    "href": "/upcoming-event-silvicola",
-    "url": "/upcoming-event-silvicola",
+    "status": "archived",
+    "href": "dispatch-event-silvicola.html",
+    "url": "dispatch-event-silvicola.html",
     "originalUrl": "/upcoming-event-silvicola"
   },
   {
@@ -149,9 +149,9 @@ window.ERPL_EVENTS = [
     "summary": "Composer Sonny-Ray Day Rider joins Jeremy Dutcher for a conversation and live musical illustrations exploring musical sovereignty and Indigenous avant-garde practice.",
     "tag": "Music / Talk",
     "relationship": "Community event / shared by ERPL",
-    "status": "upcoming",
-    "href": "/upcoming-event-sonny-ray-day-rider",
-    "url": "/upcoming-event-sonny-ray-day-rider",
+    "status": "archived",
+    "href": "dispatch-event-sonny-ray-day-rider.html",
+    "url": "dispatch-event-sonny-ray-day-rider.html",
     "originalUrl": "/upcoming-event-sonny-ray-day-rider"
   }
 ];
