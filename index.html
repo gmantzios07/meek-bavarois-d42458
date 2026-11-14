@@ -1611,7 +1611,15 @@ img,svg,video,iframe{max-width:100%}
 .erpl-hiring-banner .erpl-hiring-cta{font-weight:800;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 @media(max-width:600px){.erpl-hiring-banner{padding:11px 14px;gap:5px 12px;text-align:center}.erpl-hiring-banner .erpl-hiring-description{font-size:.85rem}}
 </style>
-</head>
+<style id="katherine-home-profile">
+.people-grid>.person-katherine{grid-column:auto;min-height:410px;border-right:var(--line)}
+.katherine-profile-heading{display:grid;grid-template-columns:110px minmax(0,1fr);gap:24px;align-items:center;margin-top:26px}
+.katherine-profile-heading img{display:block;width:110px;height:auto;aspect-ratio:4/5;border:var(--line)}
+.person-katherine .katherine-profile-heading h3{margin:0;max-width:none;font-size:clamp(2rem,3.5vw,3.8rem);line-height:.92;overflow-wrap:normal}
+.person-katherine p{margin-top:22px}
+@media(max-width:1100px) and (min-width:721px){.katherine-profile-heading{grid-template-columns:80px minmax(0,1fr);gap:16px}.katherine-profile-heading img{width:80px}.person-katherine .katherine-profile-heading h3{font-size:clamp(1.8rem,3.3vw,2.7rem)}}
+@media(max-width:720px){.people-grid>.person-katherine{border-right:0;border-bottom:var(--line);min-height:0}.katherine-profile-heading{grid-template-columns:90px minmax(0,1fr);gap:20px}.katherine-profile-heading img{width:90px}.person-katherine .katherine-profile-heading h3{font-size:clamp(1.8rem,7.3vw,3rem)}}
+</style></head>
 <body>
 <div class="site-shell">
 <header class="topbar">
@@ -1621,15 +1629,15 @@ img,svg,video,iframe{max-width:100%}
 </a>
 <button aria-controls="mainnav" aria-expanded="false" class="menu-btn">Menu</button>
 <nav aria-label="Primary navigation" class="nav" id="mainnav">
-<a href="research.html">Research</a>
-<a href="dispatches.html">Dispatches</a>
-<a href="upcoming-events.html">Upcoming Events</a>
-<a href="testimonials.html">Testimonials</a><a href="#contact">Contact</a>
+<a href='/research'>Research</a>
+<a href='/dispatches'>Dispatches</a>
+<a href='/upcoming-events'>Upcoming Events</a>
+<a href='/testimonials'>Testimonials</a><a href="#contact">Contact</a>
 </nav>
 </header>
 <main id="top">
 <!-- ERPL_HIRING_BANNER_START -->
-<a class="erpl-hiring-banner" href="dispatch-podcast-ra-hiring.html" aria-label="We're hiring: Undergraduate Research Assistant, Podcast Producer. Apply by October 26, 2026. View opportunity.">
+<a aria-label='We\'re hiring: Undergraduate Research Assistant, Podcast Producer. Apply by October 26, 2026. View opportunity.' class='erpl-hiring-banner' href='/dispatch-podcast-ra-hiring'>
 <strong>↗ We're hiring!</strong>
 <span class="erpl-hiring-description">Undergraduate Research Assistant · Podcast Producer <span aria-hidden="true">|</span> Apply by October 26</span>
 <span class="erpl-hiring-cta">View opportunity →</span>
@@ -1726,6 +1734,14 @@ img,svg,video,iframe{max-width:100%}
 <h3>Reanna Varga</h3>
 <p>Health and Physical Education student majoring in Ecotourism and Outdoor Leadership. During a Spring/Summer 2025 practicum placement, she conducted qualitative research on the experiences of students with disabilities in outdoor education. She also supports knowledge mobilization for the Lab.</p>
 </article>
+<!-- ERPL_KATHERINE_PROFILE_START -->
+<article class="person reveal person-katherine" id="katherine-huitema">
+<div class="role">Research Assistant / Podcast Producer</div>
+<div class="katherine-profile-heading"><img src="assets/katherine-huitema.png" alt="Katherine Huitema" width="640" height="800" loading="lazy"><h3>Katherine Huitema</h3></div>
+<p>Anthropology student, author, and storyteller with a background in human resources and journalism. Katherine produces <em>Lives of Inquiry</em>, ERPL’s pilot podcast exploring the people behind MRU’s research.</p>
+<a href="lives-of-inquiry.html#meet-the-producer">Meet Katherine + explore the podcast <svg class="ui-arrow-svg ui-arrow-right" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 10H16M11 5L16 10L11 15"/></svg></a>
+</article>
+<!-- ERPL_KATHERINE_PROFILE_END -->
 <article class="person reveal">
 <div class="role">Collaborator</div>
 <h3>SAMRU</h3>
