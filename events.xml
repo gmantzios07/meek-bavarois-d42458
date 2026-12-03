@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>ERPL Event Alerts</title>
+    <link>https://ethnographylabmru.ca/upcoming-events.html</link>
+    <description>New events posted by the Ethnographic Research &amp; Practice Lab at Mount Royal University.</description>
+    <language>en-ca</language>
+    <lastBuildDate>Fri, 11 Sep 2026 23:55:07 +0000</lastBuildDate>
+    <atom:link href="https://ethnographylabmru.ca/events.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Caught in the Whirlwind</title>
+      <link>https://ethnographylabmru.ca/upcoming-event-caught-in-the-whirlwind.html</link>
+      <guid isPermaLink="false">erpl-event-20261006-caught-in-the-whirlwind</guid>
+      <pubDate>Fri, 11 Sep 2026 23:55:07 +0000</pubDate>
+      <description>César J. Agudelo (BA, JD) examines the people affected by immigration law and politics in a public talk ahead of Alberta’s October referendum. Presented by the Department of Sociology and Anthropology; open to all.</description>
+      <content:encoded><![CDATA[<p><strong>Date:</strong> Tuesday, October 6, 2026</p><p><strong>Time:</strong> 11:30 a.m.–12:30 p.m.</p><p><strong>Place:</strong> EA2030 · Mount Royal University</p><p>César J. Agudelo (BA, JD) examines the people affected by immigration law and politics in a public talk ahead of Alberta’s October referendum. Presented by the Department of Sociology and Anthropology; open to all.</p>]]></content:encoded>
+      <enclosure url="https://ethnographylabmru.ca/assets/caught-in-the-whirlwind.png" type="image/png" />
+    </item>
+  </channel>
+</rss>

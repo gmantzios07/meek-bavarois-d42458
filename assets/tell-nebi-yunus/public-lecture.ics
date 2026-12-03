@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ERPL//Tell Nebi Yunus Public Lecture//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tell-nebi-yunus-lecture-20270129@ethnographylabmru.ca
+DTSTAMP:20261113T120000Z
+DTSTART:20270129T230000Z
+DTEND:20270130T010000Z
+SUMMARY:Dr. Juan Aguilar: Public lecture and reception
+LOCATION:Lincoln Park Room\, J301\, MRU main building\, Calgary
+DESCRIPTION:Public lecture by Dr. Juan Aguilar followed by a reception.\n
+ 4-6 pm Calgary time (MST). Registration details forthcoming.\nQuestions:
+  mkkelly@mtroyal.ca
+END:VEVENT
+END:VCALENDAR

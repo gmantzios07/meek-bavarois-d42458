@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="¿Cuál es tu paz? / What Is Your Peace? — an interactive workshop at Mount Royal University connecting Indigenous and Colombian experiences through storytelling, healing justice, and relational learning.">
+<title>What Is Your Peace? — ERPL Upcoming Event</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --paper:#f1eee4;--paper2:#e8e3d6;--ink:#10110f;--red:#e2462e;--blue:#1646d8;--navy:#102c59;--yellow:#edbd2a;--white:#fbfaf6;
+  --display:"Arial Narrow","Helvetica Neue",Arial,sans-serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  --pad:clamp(18px,3vw,48px);--rule:1.5px solid var(--ink)
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.48;overflow-x:hidden}a{color:inherit}img{display:block;max-width:100%}button{font:inherit}::selection{background:var(--yellow);color:var(--ink)}
+.topbar{position:sticky;top:0;z-index:50;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:20px;padding:11px var(--pad);border-bottom:var(--rule);background:rgba(241,238,228,.96);backdrop-filter:blur(14px)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}.brand-logo{width:62px;height:auto;object-fit:contain;flex:0 0 auto}.brand-wordmark{display:flex;align-items:baseline;gap:.28em;font-family:var(--display);font-size:clamp(.9rem,1.08vw,1.08rem);font-weight:950;line-height:.9;letter-spacing:-.025em;text-transform:uppercase;white-space:nowrap}.brand-mru{font-size:.82em;letter-spacing:.01em}
+.nav{display:flex;align-items:center;gap:22px}.nav a{text-decoration:none;font-family:var(--sans);font-size:.78rem;font-weight:800;line-height:1;letter-spacing:.12em;text-transform:uppercase;padding:7px 0;border-bottom:2px solid transparent;white-space:nowrap}.nav a:hover,.nav a:focus-visible,.nav a[aria-current="page"]{border-color:var(--red)}.menu{display:none;border:0;background:none;padding:7px 0;font-weight:800;text-transform:uppercase}
+.notice{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:11px var(--pad);border-bottom:var(--rule);font-size:.73rem;line-height:1.4;background:var(--paper2)}.notice strong{font:700 .62rem var(--mono);letter-spacing:.12em;text-transform:uppercase}.notice span{max-width:88ch}
+.hero{display:grid;grid-template-columns:1.02fr .98fr;border-bottom:var(--rule);min-height:760px}.hero-copy{padding:clamp(55px,7vw,112px) var(--pad) clamp(48px,6vw,88px);background:var(--ink);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between;min-width:0}.kicker{display:flex;align-items:center;gap:13px;font:700 .66rem var(--mono);letter-spacing:.15em;text-transform:uppercase}.kicker:before{content:"";width:44px;height:5px;background:var(--red)}
+.hero h1{margin:36px 0 30px;font:900 clamp(4.7rem,9.5vw,10.7rem)/.72 var(--display);letter-spacing:-.072em;text-transform:uppercase;max-width:8.5ch}.hero h1 .outline{display:block;color:transparent;-webkit-text-stroke:2px var(--paper)}.hero h1 .red{display:block;color:var(--red)}.hero h1 .plain{display:block}.deck{font-size:clamp(1.25rem,2.2vw,1.85rem);line-height:1.18;letter-spacing:-.03em;max-width:30ch;margin:0}.hero-meta{display:grid;grid-template-columns:repeat(3,1fr);margin-top:58px;border-top:1px solid rgba(241,238,228,.35);border-bottom:1px solid rgba(241,238,228,.35)}.hero-meta div{padding:16px 14px 16px 0;font:.58rem var(--mono);letter-spacing:.12em;text-transform:uppercase}.hero-meta div+div{padding-left:14px;border-left:1px solid rgba(241,238,228,.35)}.hero-meta strong{display:block;margin-top:6px;font:800 .96rem var(--sans);letter-spacing:0;text-transform:none;line-height:1.25}.hero-poster{position:relative;background:var(--navy);overflow:hidden;display:flex;align-items:center;justify-content:center;padding:clamp(18px,2.5vw,36px)}.hero-poster:before{content:"";position:absolute;width:34%;aspect-ratio:1;border-radius:50%;background:var(--yellow);right:-12%;top:-8%}.hero-poster:after{content:"";position:absolute;width:42%;height:10%;background:var(--red);left:-9%;bottom:9%;transform:rotate(-8deg)}.hero-poster img{position:relative;z-index:2;max-height:700px;width:auto;box-shadow:0 18px 60px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.25)}
+.strip{overflow:hidden;white-space:nowrap;padding:10px 0;border-bottom:var(--rule);background:var(--yellow);font:700 .63rem var(--mono);letter-spacing:.14em;text-transform:uppercase}.strip span{display:inline-block;padding-left:var(--pad)}
+.section-head{display:grid;grid-template-columns:190px 1fr;border-bottom:var(--rule)}.section-head>div{padding:20px var(--pad)}.section-head .index{border-right:var(--rule);font:.64rem var(--mono);letter-spacing:.12em;text-transform:uppercase}.section-head h2{margin:0;font:900 clamp(3rem,7vw,7rem)/.83 var(--display);letter-spacing:-.06em;text-transform:uppercase}
+.story{display:grid;grid-template-columns:.9fr 1.1fr;border-bottom:var(--rule)}.story-lead{padding:clamp(46px,6vw,88px) var(--pad);border-right:var(--rule);background:var(--paper2)}.eyebrow{font:700 .63rem var(--mono);letter-spacing:.13em;text-transform:uppercase}.story-lead h3,.register h3{margin:22px 0 24px;font:900 clamp(3.1rem,6vw,6.2rem)/.82 var(--display);letter-spacing:-.06em;text-transform:uppercase}.story-lead h3{max-width:7.8ch}.story-lead p{font-size:1.13rem;max-width:48ch}.story-body{padding:clamp(46px,6vw,88px) var(--pad)}.story-body .standfirst{margin:0 0 32px;font-size:clamp(1.45rem,2.55vw,2.35rem);line-height:1.12;letter-spacing:-.033em;max-width:28ch}.story-body p{max-width:69ch;font-size:1.03rem}.principles{display:grid;grid-template-columns:repeat(3,1fr);border-top:var(--rule);margin-top:38px}.principle{padding:22px 20px 24px 0;min-height:190px}.principle+.principle{padding-left:20px;border-left:var(--rule)}.principle .num{font:700 .6rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--red)}.principle strong{display:block;margin:18px 0 10px;font:900 clamp(1.55rem,2.3vw,2.5rem)/.92 var(--display);letter-spacing:-.045em;text-transform:uppercase}.principle p{font-size:.92rem;margin:0}
+.register{display:grid;grid-template-columns:1fr .84fr;border-bottom:var(--rule)}.register-copy{padding:clamp(48px,6vw,92px) var(--pad);border-right:var(--rule)}.register h3{max-width:8ch}.register-copy p{font-size:1.07rem;max-width:61ch}.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}.cta{display:inline-flex;align-items:center;gap:8px;padding:13px 15px;border:var(--rule);text-decoration:none;font:700 .65rem var(--mono);letter-spacing:.09em;text-transform:uppercase;background:var(--paper)}.cta:hover,.cta:focus-visible{background:var(--ink);color:var(--paper)}.cta.primary{background:var(--red);color:var(--white)}.register-meta{padding:clamp(48px,6vw,92px) var(--pad);background:var(--paper2)}.register-meta dl{margin:0;border-top:var(--rule)}.register-meta div{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:16px 0;border-bottom:var(--rule)}.register-meta dt{font:700 .6rem var(--mono);letter-spacing:.11em;text-transform:uppercase}.register-meta dd{margin:0;font-weight:800}.sponsor{margin-top:34px;padding:18px;border:var(--rule);font:.7rem var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--yellow)}
+.footer{display:flex;justify-content:space-between;gap:30px;padding:24px var(--pad) 30px;background:var(--ink);color:var(--paper);font:.61rem var(--mono);letter-spacing:.1em;text-transform:uppercase}.footer a{text-decoration:none;border-bottom:1px solid currentColor}
+@media(max-width:1120px){.topbar{grid-template-columns:1fr auto}.nav{gap:14px}.nav a{font-size:.69rem}.brand-wordmark{font-size:.82rem}.hero-meta{grid-template-columns:1fr}.hero-meta div+div{padding-left:0;border-left:0;border-top:1px solid rgba(241,238,228,.35)}.principles{grid-template-columns:1fr}.principle+.principle{padding-left:0;border-left:0;border-top:var(--rule)}}
+@media(max-width:860px){.menu{display:block}.nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:var(--rule);padding:14px var(--pad);flex-direction:column;align-items:flex-start;gap:4px}.nav.open{display:flex}.nav a{font-size:.78rem;width:100%;padding:10px 0}.brand-logo{width:50px}.brand-wordmark{font-size:.72rem;white-space:normal;max-width:185px}.notice{grid-template-columns:1fr;gap:5px}.hero,.story,.register{grid-template-columns:1fr}.hero-copy{min-height:600px}.hero-poster{min-height:670px;border-top:var(--rule)}.section-head{grid-template-columns:1fr}.section-head .index{border-right:0;border-bottom:var(--rule)}.story-lead,.register-copy{border-right:0;border-bottom:var(--rule)}}
+@media(max-width:560px){.topbar{gap:10px}.brand-logo{width:45px}.brand-wordmark{font-size:.59rem;line-height:1.02;letter-spacing:.04em;max-width:165px}.hero h1{font-size:clamp(4.1rem,20vw,6.2rem)}.hero-copy{min-height:560px}.hero-poster{min-height:540px}.footer{flex-direction:column}.register-meta div{grid-template-columns:1fr;gap:5px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="Ethnographic Research and Practice Lab home">
+    <img class="brand-logo" src="assets/erpl-nav-symbol.png" alt="" aria-hidden="true">
+    <span class="brand-wordmark"><span>Ethnographic Research &amp; Practice Lab</span><span class="brand-mru">/ MRU</span></span>
+  </a>
+  <button class="menu" aria-expanded="false" aria-controls="mainnav">Menu</button>
+  <nav class="nav" id="mainnav" aria-label="Primary">
+    <a href="research.html">Research</a>
+    <a href="dispatches.html">Dispatches</a>
+    <a href="upcoming-events.html" aria-current="page">Upcoming Events</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="notice"><strong>ERPL connection</strong><span>This event is not presented as an ERPL-organized program. ERPL co-lead Professor Gloria Pérez-Rivera is among the workshop organizers and participants.</span></div>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div>
+      <div class="kicker">Interactive workshop / October 19, 2026</div>
+      <h1><span class="plain">¿Cuál es</span><span class="outline">tu paz?</span><span class="red">What is your peace?</span></h1>
+      <p class="deck">Stories as a way to connect, heal in community, and practice reciprocal forms of learning across Indigenous and Colombian experiences.</p>
+    </div>
+    <div class="hero-meta">
+      <div>Date<strong>Monday, October 19, 2026</strong></div>
+      <div>Time<strong>10:00 a.m.–2:00 p.m.</strong></div>
+      <div>Place<strong>Room B341 · Mount Royal University</strong></div>
+    </div>
+  </div>
+  <div class="hero-poster"><img src="assets/events/what-is-your-peace.png" alt="Poster for ¿Cuál es tu paz? / What Is Your Peace?, an interactive workshop at Mount Royal University on October 19, 2026."></div>
+</section>
+
+<div class="strip"><span>STORYTELLING / HEALING JUSTICE / RECIPROCITY / INDIGENOUS + COLOMBIAN EXPERIENCES / FOOD / COMMUNITY / OCTOBER 19 / 2026 /</span></div>
+
+<section>
+  <div class="section-head"><div class="index">01 / The gathering</div><div><h2>Stories in relation</h2></div></div>
+  <div class="story">
+    <div class="story-lead">
+      <div class="eyebrow">What is your peace?</div>
+      <h3>Connect. Listen. Heal.</h3>
+      <p>The workshop begins from a simple proposition: stories can be a way of entering relation—across experience, history, and difference—without reducing those differences to sameness.</p>
+    </div>
+    <div class="story-body">
+      <p class="standfirst">An interactive workshop connecting Indigenous and Colombian experiences through storytelling, healing justice, and reciprocal relationship-building.</p>
+      <p>Participants are invited to share stories, reflect on how communities hold difficult histories, and explore practices that can strengthen reciprocal relations. The workshop also asks how relational learning might move beyond the event itself: into classrooms, communities, and everyday life.</p>
+      <p>As the event invitation puts it, the afternoon will make room for food, stories, and healing—treating conversation not as an abstract exercise, but as a practice of being with others.</p>
+      <div class="principles">
+        <div class="principle"><div class="num">01 / Story</div><strong>Experience becomes shareable</strong><p>Storytelling creates a space for situated knowledge, memory, and lived experience to enter the room on their own terms.</p></div>
+        <div class="principle"><div class="num">02 / Relation</div><strong>Reciprocity over extraction</strong><p>The workshop emphasizes reciprocal relationships rather than one-way learning or the consumption of other peoples’ experiences.</p></div>
+        <div class="principle"><div class="num">03 / Practice</div><strong>Carry it outward</strong><p>Participants are invited to think about how relational learning can reshape classrooms, communities, and ordinary forms of encounter.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="register" id="register">
+  <div class="register-copy">
+    <div class="eyebrow">02 / Join the workshop</div>
+    <h3>Make room for the conversation.</h3>
+    <p>The workshop takes place Monday, October 19, from 10:00 a.m. to 2:00 p.m. in Room B341 at Mount Royal University. Registration is requested through the event form linked from the official poster.</p>
+    <div class="cta-row">
+      <a class="cta primary" href="https://docs.google.com/forms/d/1eICdC0OU8ZUkj_T4pIyabQM4F_lPivHRGYLB-cx3MVY/edit" target="_blank" rel="noopener">Register for the workshop ↗</a>
+      <a class="cta" href="upcoming-events.html">Back to Upcoming Events ←</a>
+    </div>
+  </div>
+  <div class="register-meta">
+    <dl>
+      <div><dt>Date</dt><dd>Monday, October 19, 2026</dd></div>
+      <div><dt>Time</dt><dd>10:00 a.m.–2:00 p.m.</dd></div>
+      <div><dt>Location</dt><dd>Room B341, Mount Royal University</dd></div>
+      <div><dt>Format</dt><dd>Interactive workshop</dd></div>
+    </dl>
+    <div class="sponsor">Event sponsored by the Office of Indigenization &amp; Decolonization.</div>
+  </div>
+</section>
+
+<footer class="footer"><span>Ethnographic Research &amp; Practice Lab · Mount Royal University</span><a href="index.html#contact">Contact ERPL</a></footer>
+</main>
+<script>
+const menu=document.querySelector('.menu');const nav=document.querySelector('.nav');if(menu&&nav){menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));}
+</script>
+</body>
+</html>
