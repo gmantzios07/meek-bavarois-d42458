@@ -1174,6 +1174,49 @@ section[id]{scroll-margin-top:105px}
  .li-back{flex-wrap:wrap}
 }
 </style>
+<style id="erpl-podcast-player-styles">
+.li-hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.li-title-panel,.li-intro{min-width:0}
+.li-intro{padding-top:38px;padding-bottom:34px}
+.li-intro .li-label{font-size:.875rem;line-height:1.45;margin-bottom:16px}
+.li-intro .li-deck{font-size:clamp(1.5rem,2.3vw,2rem);line-height:1.2;max-width:29ch;margin-bottom:14px}
+.li-intro .li-intro-description{font-size:1rem;line-height:1.55;margin-bottom:24px}
+.li-listen{border:var(--line);background:var(--white);scroll-margin-top:110px}
+.li-listen:focus{outline:none}
+.li-listen:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.li-listen-meta{display:flex;justify-content:space-between;gap:16px;background:var(--yellow);padding:12px 18px;border-bottom:var(--line);font:700 .875rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.035em}
+.li-listen-body{padding:22px 18px 18px;min-width:0}
+.li-listen h2{font:900 clamp(1.9rem,3vw,2.6rem)/1 var(--display);letter-spacing:-.04em;margin:0 0 12px}
+.li-listen .li-listen-caption{font-size:1rem;line-height:1.5;margin:0 0 20px}
+.li-listen audio{display:block;width:100%;min-width:0;height:54px;color-scheme:light}
+.li-listen audio:focus-visible,.li-listen a:focus-visible,.li-actions a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.li-listen-links{display:flex;align-items:center;justify-content:space-between;gap:14px;font: .875rem/1.5 var(--mono);margin-top:10px}
+.li-listen-links a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px;text-decoration-thickness:1px}
+.li-listen-links a:hover{color:var(--blue)}
+.li-intro .li-audio-error{font-size:1rem;line-height:1.5;margin:16px 0 4px;color:#8b2514}
+.li-audio-error[hidden]{display:none}
+.li-intro .li-actions{margin-top:20px;gap:10px}
+.li-intro .li-button{font-size:.875rem;letter-spacing:.02em;padding:12px 14px}
+.li-intro .li-intro-credit{font-size:.875rem;line-height:1.5;margin:14px 0 0}
+@media(max-width:900px){
+ .li-hero{grid-template-columns:1fr}
+ .li-title-panel{padding-top:28px;padding-bottom:28px}
+ .li-title-panel h1{margin-top:28px;margin-bottom:22px}
+ .li-title-panel .li-wave{display:none}
+ .li-title-panel .li-subtitle{margin-bottom:0;max-width:none}
+ .li-intro{padding-top:28px;padding-bottom:30px}
+}
+@media(max-width:650px){
+ .li-title-panel{padding-top:24px;padding-bottom:24px}
+ .li-title-panel h1{font-size:clamp(3.3rem,13.8vw,5rem);line-height:.9;margin-top:24px;margin-bottom:18px}
+ .li-title-panel h1 span{display:inline}
+ .li-title-panel h1 .li-of{font-size:1em;line-height:inherit}
+ .li-intro .li-actions{display:grid;grid-template-columns:1fr}
+ .li-listen-meta{padding:10px 14px;letter-spacing:0}
+ .li-listen-body{padding:20px 14px 12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body class="li-page"><a class="skip-link" href="#main-content">Skip to content</a><div class="shell">
 <header class="topbar">
@@ -1195,11 +1238,25 @@ section[id]{scroll-margin-top:105px}
     <svg class="li-wave" viewBox="0 0 430 68" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="5"><path d="M4 29v10 M20 20v28 M36 28v12 M52 12v44 M68 23v22 M84 7v54 M100 16v36 M116 25v18 M132 4v60 M148 14v40 M164 23v22 M180 10v48 M196 26v16 M212 17v34 M228 30v8 M244 12v44 M260 5v58 M276 20v28 M292 10v48 M308 27v14 M324 18v32 M340 6v56 M356 22v24 M372 14v40 M388 27v14 M404 23v22 M420 30v8"/></g></svg>
   </div>
   <div class="li-intro">
-    <div class="li-label">The people behind the research</div>
-    <p class="li-deck"><em>Lives of Inquiry</em> is a podcast series produced by Katherine Huitema, with oversight and mentorship from Dr. George Mantzios.</p>
-    <p>Through conversations with MRU professors, Katherine hopes to offer current and prospective students—and anyone interested in the social sciences—an intimate look at their research, lives, and perspectives.</p>
-    <p>Beyond their academic work, the series introduces the people behind the professional titles. Who are these professors beyond the classroom and their areas of expertise? What drives their curiosity, shapes their worldviews, and inspires their work?</p>
-    <div class="li-actions"><a class="li-button primary" href="#meet-the-producer">Meet Katherine <span aria-hidden="true">&nbsp;↘</span></a><a class="li-button" href="#episode-updates">Get episode updates</a></div>
+    <p class="li-label">The people behind the research</p>
+    <p class="li-deck">What brings someone to the questions they spend their life pursuing?</p>
+    <p class="li-intro-description">Meet the people, experiences, and curiosities behind sociology and anthropology at Mount Royal University.</p>
+    <!-- ERPL_SERIES_INTRODUCTION_START -->
+    <section class="li-listen" id="listen" aria-labelledby="introduction-title" tabindex="-1">
+      <div class="li-listen-meta"><span>Series introduction</span><span aria-label="Duration: 1 minute, 8 seconds">1:08</span></div>
+      <div class="li-listen-body">
+        <h2 id="introduction-title">A first listen.</h2>
+        <p class="li-listen-caption" id="introduction-description">An introduction to <em>Lives of Inquiry</em>, produced by Katherine Huitema.</p>
+        <audio id="series-introduction" controls preload="metadata" aria-labelledby="introduction-title" aria-describedby="introduction-description" src="/assets/audio/lives-of-inquiry-introduction.mp3?v=1">
+          Your browser does not support embedded audio. Use the MP3 link below to listen.
+        </audio>
+        <p class="li-audio-error" id="introduction-error" role="status" hidden>The player could not load the recording. Please try the MP3 link below.</p>
+        <div class="li-listen-links"><a href="/assets/audio/lives-of-inquiry-introduction.mp3?v=1">Open MP3</a><span>1 min 8 sec</span></div>
+      </div>
+    </section>
+    <!-- ERPL_SERIES_INTRODUCTION_END -->
+    <div class="li-actions"><a class="li-button primary" href="#episode-updates">Get episode updates</a><a class="li-button" href="#meet-the-producer">Meet Katherine</a></div>
+    <p class="li-intro-credit">Oversight and mentorship: Dr. George Mantzios.</p>
   </div>
 </section>
 <section class="li-producer" id="meet-the-producer" aria-labelledby="producer-heading">
@@ -1241,7 +1298,7 @@ section[id]{scroll-margin-top:105px}
       </form>
     </div>
   </section>
-  <!-- ERPL_EVENT_ALERTS_END --><nav class="li-back" aria-label="Related pages"><a href="research.html">← All research projects</a><a href="index.html#people">Researchers + collaborators →</a></nav></main><footer>
+  <!-- ERPL_EVENT_ALERTS_END --><nav class="li-back" aria-label="Related pages"><a href='/research'>← All research projects</a><a href='/#people'>Researchers + collaborators →</a></nav></main><footer>
   <div>Ethnographic Research &amp; Practice Lab · Mount Royal University</div>
   <div>Calgary / Treaty 7 Territory</div>
   <div>Lives of Inquiry</div>
@@ -1270,4 +1327,13 @@ if(!reduced && 'IntersectionObserver' in window){
   document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));
 }
 
-</script></body></html>
+</script><script>
+// Keep the standard browser controls and a direct-file fallback.
+const introductionAudio = document.getElementById('series-introduction');
+const introductionError = document.getElementById('introduction-error');
+if (introductionAudio && introductionError) {
+  introductionAudio.addEventListener('error', () => { introductionError.hidden = false; });
+  introductionAudio.addEventListener('loadedmetadata', () => { introductionError.hidden = true; });
+}
+</script>
+</body></html>

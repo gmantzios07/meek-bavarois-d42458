@@ -1634,6 +1634,16 @@ img,svg,video,iframe{max-width:100%}
 @media(max-width:650px){.erpl-podcast-banner{grid-template-columns:minmax(0,1fr) auto;gap:13px 12px;padding-top:18px;padding-bottom:18px}.erpl-podcast-status{grid-column:1;justify-self:start;font-size:.6rem;padding:6px 9px}.erpl-podcast-copy{grid-column:1/-1;grid-row:2}.erpl-podcast-copy strong{font-size:1.85rem}.erpl-podcast-copy>span{font-size:.92rem}.erpl-podcast-link{grid-column:2;grid-row:1;font-size:.58rem;gap:6px;padding:3px 0}.erpl-podcast-link svg{width:16px;height:16px}}
 @media(prefers-reduced-motion:reduce){.erpl-podcast-banner,.erpl-podcast-link svg{transition:none}}
 </style>
+<style id="erpl-podcast-teaser-banner-styles">
+.erpl-podcast-status,.erpl-podcast-link{font-size:.875rem;letter-spacing:.04em}
+.erpl-podcast-copy>span{font-size:1rem}
+@media(max-width:650px){
+ .erpl-podcast-banner{gap:12px;grid-template-columns:1fr auto}
+ .erpl-podcast-status{font-size:.875rem;white-space:normal;max-width:19ch;line-height:1.35}
+ .erpl-podcast-link{font-size:.875rem;letter-spacing:0;min-height:44px}
+ .erpl-podcast-copy>span{font-size:1rem}
+}
+</style>
 </head>
 <body>
 <div class="site-shell">
@@ -1652,10 +1662,10 @@ img,svg,video,iframe{max-width:100%}
 </header>
 <main id="top">
 <!-- ERPL_PODCAST_BANNER_START -->
-<a class="erpl-podcast-banner" href="https://ethnographylabmru.ca/lives-of-inquiry" aria-label="Coming soon: Lives of Inquiry. Meet the people behind the research. Explore the podcast.">
-  <span class="erpl-podcast-status">Coming soon</span>
+<a class="erpl-podcast-banner" href="/lives-of-inquiry#listen" aria-label="Lives of Inquiry: hear the series introduction. 1 minute, 8 seconds.">
+  <span class="erpl-podcast-status">Hear the introduction</span>
   <span class="erpl-podcast-copy"><strong>Lives of Inquiry</strong><span>Meet the people behind the research.</span></span>
-  <span class="erpl-podcast-link">Explore the podcast <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 10H16M11 5L16 10L11 15"/></svg></span>
+  <span class="erpl-podcast-link">Listen · 1:08</span>
 </a>
 <!-- ERPL_PODCAST_BANNER_END -->
 <section aria-labelledby="hero-title" class="hero">
