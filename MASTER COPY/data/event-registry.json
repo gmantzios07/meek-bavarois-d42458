@@ -189,6 +189,31 @@
       "created_at": "2026-09-24T03:38:29+00:00",
       "dispatch_number": 16,
       "archived_at": "2026-11-10T17:55:04+00:00"
+    },
+    {
+      "id": "tell-nebi-yunus",
+      "original_url": "tell-nebi-yunus.html",
+      "archive_enabled": true,
+      "event_date": "2027-01-25",
+      "end_date": "2027-01-29",
+      "title_html": "Tell Nebi Yunus: 2,700 Years in VR",
+      "title": "Tell Nebi Yunus: 2,700 Years in VR",
+      "dispatch_title": "",
+      "summary_html": "Explore the digital reconstruction of Tell Nebi Yunus with Dr. Juan Aguilar during a week of immersive visits at Mount Royal University, culminating in a public lecture and reception.",
+      "summary": "Explore the digital reconstruction of Tell Nebi Yunus with Dr. Juan Aguilar during a week of immersive visits at Mount Royal University, culminating in a public lecture and reception.",
+      "meta_html": "<strong>VR experience:</strong> January 25–29, 2027 · Immersion Studio, EL3345, MRU Library.<br><strong>Public lecture + reception:</strong> Friday, January 29, 4–6 pm · Lincoln Park Room, J301.<br>Registration details coming soon.",
+      "meta": "VR experience: January 25–29, 2027 · Immersion Studio, EL3345, MRU Library. Public lecture + reception: Friday, January 29, 4–6 pm · Lincoln Park Room, J301. Registration details coming soon.",
+      "eyebrow_html": "VR experience + public lecture / Save the date",
+      "eyebrow": "VR experience + public lecture / Save the date",
+      "image_src": "assets/tell-nebi-yunus/reconstruction.jpg",
+      "image_alt": "Digital reconstruction of Tell Nebi Yunus, with monumental stone figures and an arched gateway.",
+      "tag": "VR / Talk",
+      "relationship": "Community event / shared by ERPL",
+      "ticker": "25–29 JAN / TELL NEBI YUNUS · LECTURE 29 JAN, 4–6 PM",
+      "month_label": "Jan / Mon–Fri",
+      "day_label": "25–29",
+      "source_card_html": "<a class=\"ue-gallery-card\" href=\"tell-nebi-yunus.html\"\n       data-erpl-event-id=\"tell-nebi-yunus\"\n       data-erpl-start=\"2027-01-25\" data-erpl-end=\"2027-01-29\"\n       data-erpl-ticker=\"25–29 JAN / TELL NEBI YUNUS · LECTURE 29 JAN, 4–6 PM\"\n       aria-label=\"View Tell Nebi Yunus VR experience and public lecture, January 25–29, 2027\">\n      <div class=\"ue-gallery-date\">\n        <span class=\"month\">Jan / Mon–Fri</span>\n        <span class=\"day\" style=\"font-size:2.7rem;letter-spacing:-.05em\">25–29</span>\n        <span class=\"index\">01 / 2027</span>\n      </div>\n      <div class=\"ue-gallery-copy\">\n        <p class=\"eyebrow\">VR experience + public lecture / Save the date</p>\n        <h3>Tell Nebi Yunus: 2,700 Years in VR</h3>\n        <p class=\"summary\">Explore the digital reconstruction of Tell Nebi Yunus with Dr. Juan Aguilar during a week of immersive visits at Mount Royal University, culminating in a public lecture and reception.</p>\n        <p class=\"meta\"><strong>VR experience:</strong> January 25–29, 2027 · Immersion Studio, EL3345, MRU Library.<br><strong>Public lecture + reception:</strong> Friday, January 29, 4–6 pm · Lincoln Park Room, J301.<br>Registration details coming soon.</p>\n        <span class=\"open\">View event details →</span>\n      </div>\n      <div class=\"ue-gallery-art\">\n        <img src=\"assets/tell-nebi-yunus/reconstruction.jpg\" alt=\"Digital reconstruction of Tell Nebi Yunus, with monumental stone figures and an arched gateway.\" width=\"3300\" height=\"1826\" loading=\"lazy\">\n        <span class=\"tag\">VR / Talk</span>\n      </div>\n    </a>",
+      "created_at": "2026-11-16T20:31:53+00:00"
     }
   ]
 }

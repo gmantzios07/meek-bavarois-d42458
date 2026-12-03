@@ -153,6 +153,28 @@ window.ERPL_EVENTS = [
     "href": "dispatch-event-sonny-ray-day-rider.html",
     "url": "dispatch-event-sonny-ray-day-rider.html",
     "originalUrl": "/upcoming-event-sonny-ray-day-rider"
+  },
+  {
+    "id": "tell-nebi-yunus",
+    "title": "Tell Nebi Yunus: 2,700 Years in VR",
+    "name": "Tell Nebi Yunus: 2,700 Years in VR",
+    "date": "2027-01-25",
+    "start": "2027-01-25",
+    "startDate": "2027-01-25",
+    "end": "2027-01-29",
+    "endDate": "2027-01-29",
+    "time": "VR experience: January 25–29, 2027 · Immersion Studio, EL3345, MRU Library. Public lecture + reception: Friday, January 29, 4–6 pm · Lincoln Park Room, J301. Registration details coming soon.",
+    "venue": "VR experience: January 25–29, 2027 · Immersion Studio, EL3345, MRU Library. Public lecture + reception: Friday, January 29, 4–6 pm · Lincoln Park Room, J301. Registration details coming soon.",
+    "location": "VR experience: January 25–29, 2027 · Immersion Studio, EL3345, MRU Library. Public lecture + reception: Friday, January 29, 4–6 pm · Lincoln Park Room, J301. Registration details coming soon.",
+    "type": "VR experience + public lecture / Save the date",
+    "category": "VR experience + public lecture / Save the date",
+    "summary": "Explore the digital reconstruction of Tell Nebi Yunus with Dr. Juan Aguilar during a week of immersive visits at Mount Royal University, culminating in a public lecture and reception.",
+    "tag": "VR / Talk",
+    "relationship": "Community event / shared by ERPL",
+    "status": "upcoming",
+    "href": "tell-nebi-yunus.html",
+    "url": "tell-nebi-yunus.html",
+    "originalUrl": "tell-nebi-yunus.html"
   }
 ];
 window.ERPL_EVENT_DATA = window.ERPL_EVENTS;
