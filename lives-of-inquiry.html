@@ -1217,6 +1217,12 @@ section[id]{scroll-margin-top:105px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+<style id="erpl-first-episode-styles">
+.li-release{display:grid;grid-template-columns:minmax(220px,.7fr) minmax(0,1.5fr);text-decoration:none;border-bottom:var(--line);background:var(--white)}
+.li-release>img{width:100%;height:100%;max-height:490px;object-fit:cover;object-position:center 22%;border-right:var(--line)}
+.li-release-copy{padding:clamp(26px,4vw,60px) var(--pad)}.li-release-copy h3{font:900 clamp(2.8rem,5.8vw,6rem)/.9 var(--display);text-transform:uppercase;letter-spacing:-.055em;color:var(--blue);margin:24px 0}.li-release-copy>p{max-width:62ch;font-size:1.05rem}.li-release-copy .li-release-meta,.li-release-copy .li-release-features{font:.875rem/1.5 var(--mono)}.li-release-link{display:inline-block;border-bottom:2px solid currentColor;padding:10px 0;font-size:1rem;font-weight:800}.li-release:hover .li-release-link{color:var(--blue)}.li-release:focus-visible{outline:4px solid var(--blue);outline-offset:-4px}
+@media(max-width:650px){.li-release{grid-template-columns:1fr}.li-release>img{height:330px;object-position:center 22%;border-right:0;border-bottom:var(--line)}.li-release-copy h3{font-size:clamp(2.8rem,12vw,4.7rem)}}
+</style>
 </head>
 <body class="li-page"><a class="skip-link" href="#main-content">Skip to content</a><div class="shell">
 <header class="topbar">
@@ -1255,9 +1261,16 @@ section[id]{scroll-margin-top:105px}
       </div>
     </section>
     <!-- ERPL_SERIES_INTRODUCTION_END -->
-    <div class="li-actions"><a class="li-button primary" href="#episode-updates">Get episode updates</a><a class="li-button" href="#meet-the-producer">Meet Katherine</a></div>
+    <div class="li-actions"><a class="li-button primary" href="/lives-of-inquiry-gloria-perez-rivera">Listen to episode 1</a><a class="li-button" href="#episode-updates">Get episode updates</a><a class="li-button" href="#meet-the-producer">Meet Katherine</a></div>
     <p class="li-intro-credit">Oversight and mentorship: Dr. George Mantzios.</p>
   </div>
+</section>
+<section class="li-episodes" id="episodes" aria-labelledby="episodes-heading">
+  <div class="li-section-heading"><div class="li-label">Listen / Episode 1</div><h2 id="episodes-heading">The conversations</h2></div>
+  <a class="li-release" href="/lives-of-inquiry-gloria-perez-rivera">
+    <img src="assets/podcast/gloria-perez-rivera.webp" alt="Professor Gloria Pérez-Rivera" width="1462" height="2048" loading="lazy">
+    <div class="li-release-copy"><p class="li-release-meta">Episode 1 · 11 December 2026 · 34:34</p><h3>Gloria<br>Pérez-Rivera</h3><p>From medicine in Colombia to the anthropology classroom in Canada: curiosity, generosity, displacement, and the moments that change how we see the world.</p><span class="li-release-link">Listen + follow the conversation</span><p class="li-release-features">Topic chapters · Synchronized transcript · Captions</p></div>
+  </a>
 </section>
 <section class="li-producer" id="meet-the-producer" aria-labelledby="producer-heading">
   <div class="li-section-heading"><div class="li-label">01 / People</div><h2 id="producer-heading">Meet the producer</h2></div>
@@ -1273,10 +1286,7 @@ section[id]{scroll-margin-top:105px}
     </div>
   </div>
 </section>
-<section class="li-episodes" id="episodes" aria-labelledby="episodes-heading">
-  <div class="li-section-heading"><div class="li-label">02 / Listen</div><h2 id="episodes-heading">Conversations to come</h2></div>
-  <div class="li-episode-status"><div class="li-status">In production<span>Pilot series</span></div><div class="li-episode-copy"><h3>The first conversations are taking shape.</h3><p>Episodes will appear here as they are released, alongside transcripts, show notes, and links to our guests’ scholarship. Subscribe below for new episodes and other ERPL news.</p></div></div>
-</section>
+
 <!-- ERPL_EVENT_ALERTS_START -->
   <section class="ue-alerts" id="episode-updates" aria-labelledby="episode-updates-title">
     <div class="ue-alerts-copy">
